@@ -1,0 +1,1056 @@
+row,chemical_name,class,cas_rn,smiles,match_status,name_source
+1,undecane,RB,1120-21-4,CCCCCCCCCCC,unique,chemicals
+2,"1,2-epoxybutane",RB,106-88-7,CCC1CO1,unique,chemicals
+3,ethyltriglycol,RB,112-50-5,CCOCCOCCOCCO,unique,chemicals
+4,formic acid,RB,64-18-6,OC=O,unique,chemicals
+5,2-(2-butoxyethoxy)ethyl acetate,RB,124-17-4,CCCCOCCOCCOC(C)=O,unique,chemicals
+6,2-(2-ethoxyethoxy)ethyl acetate,RB,112-15-2,CCOCCOCCOC(C)=O,unique,chemicals
+7,methanesulfonic acid,RB,75-75-2,C[S](O)(=O)=O,unique,chemicals
+8,2-ethylhexyl butyrate,RB,25415-84-3,CCCCC(CC)COC(=O)CCC,unique,chemicals
+9,m-xylene,RB,108-38-3,Cc1cccc(C)c1,unique,chemicals
+10,2-nitrobenzoic acid,RB,552-16-9,OC(=O)c1ccccc1[N+]([O-])=O,unique,chemicals
+11,coumarin,RB,91-64-5,O=C1Oc2ccccc2C=C1,unique,chemicals
+12,pentane,RB,109-66-0,CCCCC,unique,chemicals
+13,2-Methylpentane,RB,107-83-5,CCCC(C)C,unique,chemicals
+14,hexane,RB,110-54-3,CCCCCC,unique,chemicals
+15,nonane,RB,111-84-2,CCCCCCCCC,unique,chemicals
+16,lauryl chloride,RB,112-52-7,CCCCCCCCCCCCCl,unique,chemicals
+17,1-bromohexadecane,RB,112-82-3,CCCCCCCCCCCCCCCCBr,unique,chemicals
+18,amylamine,RB,110-58-7,CCCCCN,unique,chemicals
+19,trimethylamine,RB,75-50-3,CN(C)C,unique,chemicals
+20,methanol,RB,67-56-1,CO,unique,chemicals
+21,1-pentanol,RB,71-41-0,CCCCCO,unique,chemicals
+22,propylene oxide,RB,75-56-9,CC1CO1,unique,chemicals
+23,ethylene glycol,RB,107-21-1,OCCO,unique,chemicals
+24,"1,2-propanediol",RB,57-55-6,CC(O)CO,unique,chemicals
+25,"1,2-butanediol",RB,584-03-2,CCC(O)CO,unique,chemicals
+26,propargyl alcohol,RB,107-19-7,OCC#C,unique,chemicals
+27,1-methoxy-2-propanol,RB,107-98-2,COCC(C)O,unique,chemicals
+28,2-butoxyethanol,RB,111-76-2,CCCCOCCO,unique,chemicals
+29,propionaldehyde,RB,123-38-6,CCC=O,unique,chemicals
+30,5392-40-5,RB,5392-40-5,CC(C)=CCC\C(C)=C/C=O,unique,chemicals
+31,3-methyl-2-butanone,RB,563-80-4,CC(C)C(C)=O,unique,chemicals
+32,acetone,RB,67-64-1,CC(C)=O,unique,chemicals
+33,2-ethylbutanoic acid,RB,88-09-5,CCC(CC)C(O)=O,unique,chemicals
+34,22-Tricosenoic Acid,RB,65119-95-1,OC(=O)CCCCCCCCCCCCCCCCCCCCC=C,unique,PubChem CID 543855
+35,methyl acetate,RB,79-20-9,COC(C)=O,unique,chemicals
+36,ethyl acetate,RB,141-78-6,CCOC(C)=O,unique,chemicals
+37,vinyl acetate,RB,108-05-4,CC(=O)OC=C,unique,chemicals
+38,2-methoxyethyl acetate,RB,110-49-6,COCCOC(C)=O,unique,chemicals
+39,vinyl propionate,RB,105-38-4,CCC(=O)OC=C,unique,chemicals
+40,Vinyl hexanoate,RB,3050-69-9,CCCCCC(=O)OC=C,unique,PubChem CID 76451
+41,"3-Hydroxy-2,2,4-trimethylpentyl isobutyrate",RB,77-68-9,CC(C)C(O)C(C)(C)COC(=O)C(C)C,unique,chemicals
+42,dimethyl succinate,RB,106-65-0,COC(=O)CCC(=O)OC,unique,chemicals
+43,dibutyl adipate,RB,105-99-7,CCCCOC(=O)CCCCC(=O)OCCCC,unique,chemicals
+44,bis(2-ethylhexyl) azelate,RB,103-24-2,CCCCC(CC)COC(=O)CCCCCCCC(=O)OCC(CC)CCCC,unique,chemicals
+45,methyl oleate,RB,112-62-9,CCCCCCCC\C=C/CCCCCCCC(=O)OC,unique,chemicals
+46,methacrylic acid,RB,79-41-4,CC(=C)C(O)=O,unique,chemicals
+47,methyl methacrylate,RB,80-62-6,COC(=O)C(C)=C,unique,chemicals
+48,glycidyl methacrylate,RB,106-91-2,CC(=C)C(=O)OCC1CO1,unique,chemicals
+49,2-hydroxyethyl methacrylate,RB,868-77-9,CC(=C)C(=O)OCCO,unique,chemicals
+50,Diethylene glycol dimethacrylate,RB,2358-84-1,CC(=C)C(=O)OCCOCCOC(=O)C(C)=C,unique,PubChem CID 16891
+51,diethyl fumarate,RB,623-91-6,CCOC(=O)\C=C\C(=O)OCC,unique,chemicals
+52,dichloroacetic acid,RB,79-43-6,OC(=O)C(Cl)Cl,unique,chemicals
+53,Lauryldimethylbetaine,RB,683-10-3,CCCCCCCCCCCC[N+](C)(C)CC([O-])=O,unique,PubChem CID 4292413
+54,dl-aspartic acid,RB,617-45-8,NC(CC(O)=O)C(O)=O,unique,chemicals
+55,glyoxylic acid,RB,298-12-4,OC(=O)C=O,unique,chemicals
+56,cyanoacetic acid,RB,372-09-8,OC(=O)CC#N,unique,chemicals
+57,cocamidopropyl betaine,RB,4292-10-8,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC([O-])=O,unique,chemicals
+58,2-methyl-1-propanol,RB,78-83-1,CC(C)CO,unique,chemicals
+59,3-Methoxy-3-methylbutyl acetate,RB,103429-90-9,COC(C)(C)CCOC(C)=O,unique,PubChem CID 62308
+60,3-ethylphenol,RB,620-17-7,CCc1cccc(O)c1,unique,chemicals
+61,4-ethylphenol,RB,123-07-9,CCc1ccc(O)cc1,unique,chemicals
+62,"2,4-Dimethylphenol",RB,105-67-9,Cc1ccc(O)c(C)c1,unique,chemicals
+63,"1,2-dimethoxybenzene",RB,91-16-7,COc1ccccc1OC,unique,chemicals
+64,benzyl acetate,RB,140-11-4,CC(=O)OCc1ccccc1,unique,chemicals
+65,cinnamyl alcohol,RB,104-54-1,OC/C=C/c1ccccc1,unique,chemicals
+66,4-hydroxybenzaldehyde,RB,123-08-0,Oc1ccc(C=O)cc1,unique,chemicals
+67,vanillin,RB,121-33-5,COc1cc(C=O)ccc1O,unique,chemicals
+68,o-toluic acid,RB,118-90-1,Cc1ccccc1C(O)=O,unique,chemicals
+69,dimethyl phthalate,RB,131-11-3,COC(=O)c1ccccc1C(=O)OC,unique,chemicals
+70,diisobutyl phthalate,RB,84-69-5,CC(C)COC(=O)c1ccccc1C(=O)OCC(C)C,unique,chemicals
+71,dimethyl isophthalate,RB,1459-93-4,COC(=O)c1cccc(c1)C(=O)OC,unique,chemicals
+72,trimellitic anhydride,RB,552-30-7,OC(=O)c1ccc2C(=O)OC(=O)c2c1,unique,chemicals
+73,benzyl benzoate,RB,120-51-4,O=C(OCc1ccccc1)c2ccccc2,unique,chemicals
+74,4-hydroxybenzoic acid,RB,99-96-7,OC(=O)c1ccc(O)cc1,unique,chemicals
+75,4-hydroxybenzenesulfonic acid,RB,98-67-9,Oc1ccc(cc1)[S](O)(=O)=O,unique,chemicals
+76,gamma-terpinene,RB,99-85-4,CC(C)C1=CCC(=CC1)C,unique,chemicals
+77,cyclohexanol,RB,108-93-0,OC1CCCCC1,unique,chemicals
+78,2-Methylcyclohexyl acetate,RB,5726-19-2,CC1CCCCC1OC(C)=O,unique,PubChem CID 98345
+79,triphenyl phosphate,RB,115-86-6,O=[P](Oc1ccccc1)(Oc2ccccc2)Oc3ccccc3,unique,chemicals
+80,p-tolualdehyde,RB,104-87-0,Cc1ccc(C=O)cc1,unique,chemicals
+81,camphor,RB,76-22-2,CC1(C)C2CCC1(C)C(=O)C2,unique,chemicals
+82,alpha-pinene,RB,80-56-8,CC1=CCC2CC1C2(C)C,unique,chemicals
+83,borneol,RB,507-70-0,CC1(C)[C@@H]2CC[C@@]1(C)[C@@H](O)C2,unique,chemicals
+84,diketene,RB,674-82-8,C=C1CC(=O)O1,unique,chemicals
+85,phthalide,RB,87-41-2,O=C1OCc2ccccc12,unique,chemicals
+86,2-furaldehyde,RB,98-01-1,O=Cc1occc1,unique,chemicals
+87,tetrahydrofurfuryl alcohol,RB,97-99-4,OCC1CCCO1,unique,chemicals
+88,phthalimide,RB,85-41-6,O=C1NC(=O)c2ccccc12,unique,chemicals
+89,1-methyl-2-pyrrolidinone,RB,872-50-4,CN1CCCC1=O,unique,chemicals
+90,indole,RB,120-72-9,[nH]1ccc2ccccc12,unique,chemicals
+91,"1,3-propanesultone",RB,1120-71-4,O=[S]1(=O)CCCO1,unique,chemicals
+92,actane,RB,4719-04-4,OCCN1CN(CCO)CN(CCO)C1,unique,chemicals
+93,ethyl 4-(2-chloroacetamido)benzoate,RB,26226-72-2,CCOC(=O)c1ccc(NC(=O)CCl)cc1,unique,chemicals
+94,citicoline,RB,987-78-0,C[N+](C)(C)O[P]([O-])(=O)O[P](O)(=O)OC[C@H]1O[C@H]([C@H](O)[C@@H]1O)N2C=CC(=NC2=O)N,unique,chemicals
+95,dl-phenylalanine,RB,150-30-1,NC(Cc1ccccc1)C(O)=O,unique,chemicals
+96,(-)-Cystine,RB,56-89-3,N[C@@H](CSSC[C@H](N)C(O)=O)C(O)=O,unique,PubChem CID 67678
+97,eicosane,RB,112-95-8,CCCCCCCCCCCCCCCCCCCC,unique,chemicals
+98,isobutylamine,RB,78-81-9,CC(C)CN,unique,chemicals
+99,dimethylamine,RB,124-40-3,CNC,unique,chemicals
+100,diethylamine,RB,109-89-7,CCNCC,unique,chemicals
+101,ethanol,RB,64-17-5,CCO,unique,chemicals
+102,isopropanol,RB,67-63-0,CC(C)O,unique,chemicals
+103,2-ethylhexanol,RB,104-76-7,CCCCC(CC)CO,unique,chemicals
+104,1-octanol,RB,111-87-5,CCCCCCCCO,unique,chemicals
+105,1-tridecanol,RB,112-70-9,CCCCCCCCCCCCCO,unique,chemicals
+106,titanium tetraisopropanolate,RB,546-68-9,CC(C)O[Ti](OC(C)C)(OC(C)C)OC(C)C,unique,chemicals
+107,"1,4-butanediol",RB,110-63-4,OCCCCO,unique,chemicals
+108,oleyl alcohol,RB,143-28-2,CCCCCCCCC=CCCCCCCCCO,unique,chemicals
+109,allyl alcohol,RB,107-18-6,OCC=C,unique,chemicals
+110,ethanolamine,RB,141-43-5,NCCO,unique,chemicals
+111,3-methoxy-1-butanol,RB,2517-43-3,COC(C)CCO,unique,chemicals
+112,acetaldehyde,RB,75-07-0,CC=O,unique,chemicals
+113,isobutyraldehyde,RB,78-84-2,CC(C)C=O,unique,chemicals
+114,4-methyl-2-pentanone,RB,108-10-1,CC(C)CC(C)=O,unique,chemicals
+115,"2,4-pentanedione",RB,123-54-6,CC(=O)CC(C)=O,unique,chemicals
+116,linoleic acid,RB,60-33-3,CCCCC\C=C/C/C=C\CCCCCCCC(O)=O,unique,chemicals
+117,propionic anhydride,RB,123-62-6,CCC(=O)OC(=O)CC,unique,chemicals
+118,lauroyl peroxide,RB,105-74-8,CCCCCCCCCCCC(=O)OOC(=O)CCCCCCCCCCC,unique,chemicals
+119,Glyceryl tri(2-ethylhexanoate),RB,7360-38-5,CCCCC(CC)C(=O)OCC(COC(=O)C(CC)CCCC)OC(=O)C(CC)CCCC,unique,PubChem CID 110973
+120,sec-butyl acetate,RB,105-46-4,CCC(C)OC(C)=O,unique,chemicals
+121,2-ethoxyethyl acetate,RB,111-15-9,CCOCCOC(C)=O,unique,chemicals
+122,adipic acid monoethyl ester,RB,626-86-8,CCOC(=O)CCCCC(O)=O,unique,chemicals
+123,dioleyl adipate,RB,40677-77-8,CCCCCCCC\C=C/CCCCCCCCOC(=O)CCCCC(=O)OCCCCCCCC\C=C/CCCCCCCC,unique,chemicals
+124,sebacic acid,RB,111-20-6,OC(=O)CCCCCCCCC(O)=O,unique,chemicals
+125,tetradecanedioic acid,RB,821-38-5,OC(=O)CCCCCCCCCCCCC(O)=O,unique,chemicals
+126,bis[2-(2-butoxyethoxy)ethyl] adipate,RB,141-17-3,CCCCOCCOCCOC(=O)CCCCC(=O)OCCOCCOCCCC,unique,chemicals
+127,diethyl malonate,RB,105-53-3,CCOC(=O)CC(=O)OCC,unique,chemicals
+128,lusmit,RB,123-28-4,CCCCCCCCCCCCOC(=O)CCSCCC(=O)OCCCCCCCCCCCC,unique,chemicals
+129,diethyl oxalate,RB,95-92-1,CCOC(=O)C(=O)OCC,unique,chemicals
+130,2-ethylhexyl methacrylate,RB,688-84-6,CCCCC(CC)COC(=O)C(C)=C,unique,chemicals
+131,butyl methacrylate,RB,97-88-1,CCCCOC(=O)C(C)=C,unique,chemicals
+132,octadecyl methacrylate,RB,32360-05-7,CCCCCCCCCCCCCCCCCCOC(=O)C(C)=C,unique,chemicals
+133,,RB,,,ambiguous,
+134,glycolic acid,RB,79-14-1,OCC(O)=O,unique,chemicals
+135,sec-butyl acetoacetate,RB,13562-76-0,CCC(C)OC(=O)CC(C)=O,unique,chemicals
+136,methacrylonitrile,RB,126-98-7,CC(=C)C#N,unique,chemicals
+137,n-methyltaurine,RB,107-68-6,CNCC[S](O)(=O)=O,unique,chemicals
+138,ethyl chloroformate,RB,541-41-3,CCOC(Cl)=O,unique,chemicals
+139,monolauryl phosphate,RB,2627-35-2,CCCCCCCCCCCCO[P](O)(O)=O,unique,chemicals
+140,myrcene,RB,123-35-3,CC(C)=CCCC(=C)C=C,unique,chemicals
+141,glycidol,RB,556-52-5,OCC1CO1,unique,chemicals
+142,cis-3-hexen-1-ol,RB,928-96-1,CC\C=C/CCO,unique,chemicals
+143,1-butoxy-2-propanol,RB,5131-66-8,CCCCOCC(C)O,unique,chemicals
+144,plasticizer 3gh,RB,95-08-9,CCC(CC)C(=O)OCCOCCOCCOC(=O)C(CC)CC,unique,chemicals
+145,allylidene diacetate,RB,869-29-4,CC(=O)OC(OC(C)=O)C=C,unique,chemicals
+146,thiourea dioxide,RB,1758-73-2,NC(=N)[S](O)=O,unique,chemicals
+147,p-Cymene,RB,99-87-6,CC(C)c1ccc(C)cc1,unique,chemicals
+148,phenethylamine,RB,64-04-0,NCCc1ccccc1,unique,chemicals
+149,phenol,RB,108-95-2,Oc1ccccc1,unique,chemicals
+150,catechol,RB,120-80-9,Oc1ccccc1O,unique,chemicals
+151,4-methoxyphenol,RB,150-76-5,COc1ccc(O)cc1,unique,chemicals
+152,methyleugenol,RB,93-15-2,COc1ccc(CC=C)cc1OC,unique,chemicals
+153,"2,4,6-trichlorophenol",RB,88-06-2,Oc1c(Cl)cc(Cl)cc1Cl,unique,chemicals
+154,cuminaldehyde,RB,122-03-2,CC(C)c1ccc(C=O)cc1,unique,chemicals
+155,ethyl vanillin,RB,121-32-4,CCOc1cc(C=O)ccc1O,unique,chemicals
+156,pyromellitic dianhydride,RB,89-32-7,O=C1OC(=O)c2cc3C(=O)OC(=O)c3cc12,unique,chemicals
+157,diethyl phthalate,RB,84-66-2,CCOC(=O)c1ccccc1C(=O)OCC,unique,chemicals
+158,benzyl butyl phthalate,RB,85-68-7,CCCCOC(=O)c1ccccc1C(=O)OCc2ccccc2,unique,chemicals
+159,diallyl phthalate,RB,131-17-9,C=CCOC(=O)c1ccccc1C(=O)OCC=C,unique,chemicals
+160,dimethyl terephthalate,RB,120-61-6,COC(=O)c1ccc(cc1)C(=O)OC,unique,chemicals
+161,4-isopropylbenzoic acid,RB,536-66-3,CC(C)c1ccc(cc1)C(O)=O,unique,chemicals
+162,phthalic anhydride,RB,85-44-9,O=C1OC(=O)c2ccccc12,unique,chemicals
+163,benzoyl peroxide,RB,94-36-0,O=C(OOC(=O)c1ccccc1)c2ccccc2,unique,chemicals
+164,"Tributyl benzene-1,2,4-tricarboxylate",RB,1726-23-4,CCCCOC(=O)c1ccc(C(=O)OCCCC)c(c1)C(=O)OCCCC,unique,PubChem CID 74411
+165,benzoic acid,RB,65-85-0,OC(=O)c1ccccc1,unique,chemicals
+166,4-aminobenzoic acid,RB,150-13-0,Nc1ccc(cc1)C(O)=O,unique,chemicals
+167,isoamyl salicylate,RB,87-20-7,CC(C)CCOC(=O)c1ccccc1O,unique,chemicals
+168,salicylic acid,RB,69-72-7,OC(=O)c1ccccc1O,unique,chemicals
+169,aspirin,RB,50-78-2,CC(=O)Oc1ccccc1C(O)=O,unique,chemicals
+170,ethyl 4-methoxybenzoylacetate,RB,2881-83-6,CCOC(=O)CC(=O)c1ccc(OC)cc1,unique,chemicals
+171,benzenesulfonic acid,RB,98-11-3,O[S](=O)(=O)c1ccccc1,unique,chemicals
+172,cyclohexanone,RB,108-94-1,O=C1CCCCC1,unique,chemicals
+173,2-naphthoic acid,RB,93-09-4,OC(=O)c1ccc2ccccc2c1,unique,chemicals
+174,piperonal,RB,120-57-0,O=Cc1ccc2OCOc2c1,unique,chemicals
+175,4-hydroxypyridine,RB,626-64-2,O=C1C=CNC=C1,unique,chemicals
+176,quinaldic acid,RB,93-10-7,OC(=O)c1ccc2ccccc2n1,unique,chemicals
+177,dimethoxane,RB,828-00-2,CC1CC(OC(C)O1)OC(C)=O,unique,chemicals
+178,azepan-2-one,RB,105-60-2,O=C1CCCCCN1,unique,chemicals
+179,,RB,,,ambiguous,
+180,glycomul s,RB,1338-41-6,CCCCCCCCCCCCCCCCCC(=O)OCC(O)[C@H]1OC[C@@H](O)[C@@H]1O,unique,chemicals
+181,,RB,72-87-7,CC(=O)NC1C(O)OC(CO)C(O)C1O,unique,
+182,"n-methyl-1,3-propanediamine",RB,6291-84-5,CNCCCN,unique,chemicals
+183,dioctylamine,RB,1120-48-5,CCCCCCCCNCCCCCCCC,unique,chemicals
+184,1-hexacosanol,RB,506-52-5,CCCCCCCCCCCCCCCCCCCCCCCCCCO,unique,chemicals
+185,2-octanol,RB,123-96-6,CCCCCCC(C)O,unique,chemicals
+186,"1,2-Epoxyeicosane",RB,19780-16-6,CCCCCCCCCCCCCCCCCCC1CO1,unique,PubChem CID 89221
+187,"3-methyl-1,5-pentanediol",RB,4457-71-0,CC(CCO)CCO,unique,chemicals
+188,mesityl oxide,RB,141-79-7,CC(C)=CC(C)=O,unique,chemicals
+189,acetic acid,RB,64-19-7,CC(O)=O,unique,chemicals
+190,ethylene distearate,RB,627-83-8,CCCCCCCCCCCCCCCCCC(=O)OCCOC(=O)CCCCCCCCCCCCCCCCC,unique,chemicals
+191,bis(2-ethylhexyl) adipate,RB,103-23-1,CCCCC(CC)COC(=O)CCCCC(=O)OCC(CC)CCCC,unique,chemicals
+192,dioctyl sebacate,RB,2432-87-3,CCCCCCCCOC(=O)CCCCCCCCC(=O)OCCCCCCCC,unique,chemicals
+193,"3,3'-thiodipropionic acid",RB,111-17-1,OC(=O)CCSCCC(O)=O,unique,chemicals
+194,acrylamide,RB,79-06-1,NC(=O)C=C,unique,chemicals
+195,2-(diethylamino)ethyl methacrylate,RB,105-16-8,CCN(CC)CCOC(=O)C(C)=C,unique,chemicals
+196,n-(butoxymethyl)acrylamide,RB,1852-16-0,CCCCOCNC(=O)C=C,unique,chemicals
+197,,RB,,,ambiguous,
+198,lactic acid,RB,50-21-5,CC(O)C(O)=O,unique,chemicals
+199,Malic Acid,RB,617-48-1,OC(CC(O)=O)C(O)=O,unique,PubChem CID 525
+200,methyl acetoacetate,RB,105-45-3,COC(=O)CC(C)=O,unique,chemicals
+201,allyl diglycol carbonate,RB,142-22-3,C=CCOC(=O)OCCOCCOC(=O)OCC=C,unique,chemicals
+202,isobutyldiurea,RB,6104-30-9,CC(C)C(NC(N)=O)NC(N)=O,unique,chemicals
+203,6-methyl-5-hepten-2-one,RB,110-93-0,CC(C)=CCCC(C)=O,unique,chemicals
+204,benzyl chloride,RB,100-44-7,ClCc1ccccc1,unique,chemicals
+205,acetoacetanilide,RB,102-01-2,CC(=O)CC(=O)Nc1ccccc1,unique,chemicals
+206,2415-85-2,RB,2415-85-2,CC(=O)CC(=O)Nc1ccc(C)cc1,unique,chemicals
+207,n-benzylacetamide,RB,588-46-5,CC(=O)NCc1ccccc1,unique,chemicals
+208,3-pentadecylphenol,RB,501-24-6,CCCCCCCCCCCCCCCc1cccc(O)c1,unique,chemicals
+209,hydroquinone,RB,123-31-9,Oc1ccc(O)cc1,unique,chemicals
+210,4'-methylacetophenone,RB,122-00-9,CC(=O)c1ccc(C)cc1,unique,chemicals
+211,diisononyl phthalate,RB,28553-12-0,CC(C)CCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCC(C)C,unique,chemicals
+212,isophthalic acid,RB,121-91-5,OC(=O)c1cccc(c1)C(O)=O,unique,chemicals
+213,resorcinol monobenzoate,RB,136-36-7,Oc1cccc(OC(=O)c2ccccc2)c1,unique,chemicals
+214,terpinolene,RB,586-62-9,CC(C)=C1CCC(=CC1)C,unique,chemicals
+215,dicyclohexylamine,RB,101-83-7,C1CCC(CC1)NC2CCCCC2,unique,chemicals
+216,Tribenzyl phosphite,RB,15205-57-9,C(OP(OCc1ccccc1)OCc2ccccc2)c3ccccc3,unique,PubChem CID 11810300
+217,3-methoxybenzaldehyde,RB,591-31-1,COc1cccc(C=O)c1,unique,chemicals
+218,4-bromobiphenyl,RB,92-66-0,Brc1ccc(cc1)c2ccccc2,unique,chemicals
+219,2-oxetanone,RB,57-57-8,O=C1CCO1,unique,chemicals
+220,furfuryl alcohol,RB,98-00-0,OCc1occc1,unique,chemicals
+221,gamma-butyrolactone,RB,96-48-0,O=C1CCCO1,unique,chemicals
+222,2-acetylbutyrolactone,RB,517-23-7,CC(=O)C1CCOC1=O,unique,chemicals
+223,propylene carbonate,RB,108-32-7,CC1COC(=O)O1,unique,chemicals
+224,"2,6-pyridinedicarboxylic acid",RB,499-83-2,OC(=O)c1cccc(n1)C(O)=O,unique,chemicals
+225,glycine,RB,56-40-6,NCC(O)=O,unique,chemicals
+226,hydantoin,RB,461-72-3,O=C1CNC(=O)N1,unique,chemicals
+227,Pyridoxal,RB,66-72-8,Cc1ncc(CO)c(C=O)c1O,unique,PubChem CID 1050
+228,l-glutamine,RB,56-85-9,N[C@@H](CCC(N)=O)C(O)=O,unique,chemicals
+229,allyl chloride,RB,107-05-1,ClCC=C,unique,chemicals
+230,glycerol,RB,56-81-5,OCC(O)CO,unique,chemicals
+231,"3-chloro-1,2-propanediol",RB,96-24-2,OCC(O)CCl,unique,chemicals
+232,deanol,RB,108-01-0,CN(C)CCO,unique,chemicals
+233,2-(Hydroxymethylamino)ethanol,RB,34375-28-5,OCCNCO,unique,PubChem CID 14943731
+234,glyoxal,RB,107-22-2,O=CC=O,unique,chemicals
+235,isooctadecanoic acid,RB,2724-58-5,CC(C)CCCCCCCCCCCCCCC(O)=O,unique,chemicals
+236,glycerol 1-monooleate,RB,111-03-5,CCCCCCCC\C=C/CCCCCCCC(=O)OCC(O)CO,unique,chemicals
+237,acetamide,RB,60-35-5,CC(N)=O,unique,chemicals
+238,3-methoxybutyl acetate,RB,4435-53-4,COC(C)CCOC(C)=O,unique,chemicals
+239,butyl octadec-9-enoate,RB,142-77-8,CCCCCCCC/C=C/CCCCCCCC(=O)OCCCC,unique,chemicals
+240,acrylic acid,RB,79-10-7,OC(=O)C=C,unique,chemicals
+241,butyl acrylate,RB,141-32-2,CCCCOC(=O)C=C,unique,chemicals
+242,allyl methacrylate,RB,96-05-9,CC(=C)C(=O)OCC=C,unique,chemicals
+243,l-arginine,RB,74-79-3,N[C@@H](CCCN=C(N)N)C(O)=O,unique,chemicals
+244,,RB,8013-07-8,CCCCCC1OC1CC2OC2CCCCCCCC(=O)OCC(COC(=O)CCCCCCCC3OC3CC4OC4CCCCC)OC(=O)CCCCCCCC5OC5CC6OC6CCCCC,unique,
+245,nonanenitrile,RB,2243-27-8,CCCCCCCCC#N,unique,chemicals
+246,acetonitrile,RB,75-05-8,CC#N,unique,chemicals
+247,ethyl cyanoacetate,RB,105-56-6,CCOC(=O)CC#N,unique,chemicals
+248,tristearyl phosphite,RB,2082-80-6,CCCCCCCCCCCCCCCCCCOP(OCCCCCCCCCCCCCCCCCC)OCCCCCCCCCCCCCCCCCC,unique,chemicals
+249,acetanilide,RB,103-84-4,CC(=O)Nc1ccccc1,unique,chemicals
+250,benzylamine,RB,100-46-9,NCc1ccccc1,unique,chemicals
+251,resorcinol,RB,108-46-3,Oc1cccc(O)c1,unique,chemicals
+252,phenetole,RB,103-73-1,CCOc1ccccc1,unique,chemicals
+253,p-anisidine,RB,104-94-9,COc1ccc(N)cc1,unique,chemicals
+254,benzaldehyde,RB,100-52-7,O=Cc1ccccc1,unique,chemicals
+255,acetophenone,RB,98-86-2,CC(=O)c1ccccc1,unique,chemicals
+256,dibutyl phthalate,RB,84-74-2,CCCCOC(=O)c1ccccc1C(=O)OCCCC,unique,chemicals
+257,dehp,RB,117-81-7,CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC,unique,chemicals
+258,4-nitrobenzoic acid,RB,62-23-7,OC(=O)c1ccc(cc1)[N+]([O-])=O,unique,chemicals
+259,gallic acid,RB,149-91-7,OC(=O)c1cc(O)c(O)c(O)c1,unique,chemicals
+260,benzonitrile,RB,100-47-0,N#Cc1ccccc1,unique,chemicals
+261,cyclohexylamine,RB,108-91-8,NC1CCCCC1,unique,chemicals
+262,lyral,RB,31906-04-4,CC(C)(O)CCCC1=CCC(CC1)C=O,unique,chemicals
+263,2-allylphenol,RB,1745-81-9,Oc1ccccc1CC=C,unique,chemicals
+264,biphenyl,RB,92-52-4,c1ccc(cc1)c2ccccc2,unique,chemicals
+265,ethylene carbonate,RB,96-49-1,O=C1OCCO1,unique,chemicals
+266,2-hydroxypyridine,RB,142-08-5,O=C1NC=CC=C1,unique,chemicals
+267,piperidine,RB,110-89-4,C1CCNCC1,unique,chemicals
+268,dipentax,RB,101-25-7,O=NN1CN2CN(C1)CN(C2)N=O,unique,chemicals
+269,,RB,,,ambiguous,
+270,myristyl myristate,RB,3234-85-3,CCCCCCCCCCCCCCOC(=O)CCCCCCCCCCCCC,unique,chemicals
+271,pentadecane,RB,629-62-9,CCCCCCCCCCCCCCC,unique,chemicals
+272,"1,6-hexanediamine",RB,124-09-4,NCCCCCCN,unique,chemicals
+273,diethanolamine,RB,111-42-2,OCCNCCO,unique,chemicals
+274,distearyl thiodipropionate,RB,693-36-7,CCCCCCCCCCCCCCCCCCOC(=O)CCSCCC(=O)OCCCCCCCCCCCCCCCCCC,unique,chemicals
+275,ethyl acrylate,RB,140-88-5,CCOC(=O)C=C,unique,chemicals
+276,2-ethylhexyl acrylate,RB,103-11-7,CCCCCCCCOC(=O)C=C,unique,chemicals
+277,maleic anhydride,RB,108-31-6,O=C1OC(=O)C=C1,unique,chemicals
+278,isobutyronitrile,RB,78-82-0,CC(C)C#N,unique,chemicals
+279,benzene,RB,71-43-2,c1ccccc1,unique,chemicals
+280,anisole,RB,100-66-3,COc1ccccc1,unique,chemicals
+281,o-anisidine,RB,90-04-0,COc1ccccc1N,unique,chemicals
+282,anthraquinone,RB,84-65-1,O=C1c2ccccc2C(=O)c3ccccc13,unique,chemicals
+283,Sorbitan mono-(9Z)-9-octadecenoate,RB,1338-43-8,CCCCCCCC/C=C/CCCCCCCC(=O)OCC(O)C1OCC(O)C1O,unique,PubChem CID 9920342
+284,Span 40,RB,26266-57-9,CCCCCCCCCCCCCCCC(=O)OC[C@@H](O)[C@H]1OC[C@H](O)[C@H]1O,unique,PubChem CID 16212480
+285,"3,4-dichlorobenzyl chloride",NRB,102-47-6,ClCc1ccc(Cl)c(Cl)c1,unique,chemicals
+286,dicyclohexylcarbodiimide,NRB,538-75-0,C1CCC(CC1)N=C=NC2CCCCC2,unique,chemicals
+287,"cis-1,2,3,6-tetrahydrophthalic anhydride",NRB,935-79-5,O=C1OC(=O)C2CC=CCC12,unique,chemicals
+288,perfluorododecanoic acid,NRB,307-55-1,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,unique,chemicals
+289,perfluorotetradecanoic acid,NRB,376-06-7,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,unique,chemicals
+290,hexachlorobenzene,NRB,118-74-1,Clc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,unique,chemicals
+291,"2,4,6-tri-tert-butylphenol",NRB,732-26-3,CC(C)(C)c1cc(c(O)c(c1)C(C)(C)C)C(C)(C)C,unique,chemicals
+292,"1,5,9-Cyclododecatriene",NRB,4904-61-4,C\1C\C=C\CC\C=C\CC\C=C1,unique,PubChem CID 12668
+293,perhexa 3m,NRB,6731-36-8,CC1CC(C)(C)CC(C1)(OOC(C)(C)C)OOC(C)(C)C,unique,chemicals
+294,tetraphenyltin,NRB,595-90-4,c1ccc(cc1)[Sn](c2ccccc2)(c3ccccc3)c4ccccc4,unique,chemicals
+295,"2,4-Bis(1,1-dimethylethyl)-6-[2-(2-nitrophenyl)diazenyl]phenol",NRB,52184-14-2,CC(C)(C)c1cc(N=Nc2ccccc2[N+]([O-])=O)c(O)c(c1)C(C)(C)C,unique,PubChem CID 104110
+296,"1,3,5-tri-tert-butylbenzene",NRB,1460-02-2,CC(C)(C)c1cc(cc(c1)C(C)(C)C)C(C)(C)C,unique,chemicals
+297,"4,4'-dibromobiphenyl",NRB,92-86-4,Brc1ccc(cc1)c2ccc(Br)cc2,unique,chemicals
+298,118-82-1,NRB,118-82-1,CC(C)(C)c1cc(Cc2cc(c(O)c(c2)C(C)(C)C)C(C)(C)C)cc(c1O)C(C)(C)C,unique,chemicals
+299,dicofol,NRB,115-32-2,OC(c1ccc(Cl)cc1)(c2ccc(Cl)cc2)C(Cl)(Cl)Cl,unique,chemicals
+300,,NRB,,,ambiguous,
+301,aldrin,NRB,309-00-2,ClC1=C(Cl)[C@]2(Cl)[C@@H]3[C@@H]4C[C@@H](C=C4)[C@@H]3[C@@]1(Cl)C2(Cl)Cl,unique,chemicals
+302,Chlordane,NRB,57-74-9,ClC1CC2C(C1Cl)C3(Cl)C(=C(Cl)C2(Cl)C3(Cl)Cl)Cl,unique,PubChem CID 11954021
+303,"[1,1'-biphenyl]-4-ol, 3,5-bis(1,1-dimethylethyl)-",NRB,2668-47-5,CC(C)(C)c1cc(cc(c1O)C(C)(C)C)c2ccccc2,unique,chemicals
+304,"N,N-dicyclohexyl-2-benzothiazolesulfenamide",NRB,4979-32-2,C1CCC(CC1)N(Sc2sc3ccccc3n2)C4CCCCC4,unique,PubChem CID 21080
+305,"bis(2,3,3,3-tetrachloropropyl) ether",NRB,127-90-2,ClC(COCC(Cl)C(Cl)(Cl)Cl)C(Cl)(Cl)Cl,unique,chemicals
+306,"1,2,3-Trichlorobenzene",NRB,12002-48-1,Clc1cccc(Cl)c1Cl,unique,PubChem CID 6895
+307,"1,2,3,4-tetrachlorobenzene",NRB,634-66-2,Clc1ccc(Cl)c(Cl)c1Cl,unique,chemicals
+308,"1,2,4,5-tetrachlorobenzene",NRB,95-94-3,Clc1cc(Cl)c(Cl)cc1Cl,unique,chemicals
+309,pentachlorobenzene,NRB,608-93-5,Clc1cc(Cl)c(Cl)c(Cl)c1Cl,unique,chemicals
+310,chlornitrofen,NRB,1836-77-7,[O-][N+](=O)c1ccc(Oc2c(Cl)cc(Cl)cc2Cl)cc1,unique,chemicals
+311,"2,6-Dicyclohexylphenol",NRB,4821-19-6,Oc1c(cccc1C2CCCCC2)C3CCCCC3,unique,PubChem CID 78540
+312,diphenylmethane,NRB,101-81-5,C(c1ccccc1)c2ccccc2,unique,chemicals
+313,"Benzenamine, 4,4'-methylenebis(2,3-dichloro-",NRB,42240-73-3,Nc1ccc(Cc2ccc(N)c(Cl)c2Cl)c(Cl)c1Cl,unique,PubChem CID 148445
+314,n-phenyl-1-naphthylamine,NRB,90-30-2,N(c1ccccc1)c2cccc3ccccc23,unique,chemicals
+315,"1,1,4,7,7-pentamethyldiethylenetriamine",NRB,3030-47-5,CN(C)CCN(C)CCN(C)C,unique,chemicals
+316,"1,1-dimethylhydrazine",NRB,57-14-7,CN(C)N,unique,chemicals
+317,bronopol,NRB,52-51-7,OCC(Br)(CO)[N+]([O-])=O,unique,chemicals
+318,dimethyl ether,NRB,115-10-6,COC,unique,chemicals
+319,diisopropyl ether,NRB,108-20-3,CC(C)OC(C)C,unique,chemicals
+320,diglyme,NRB,111-96-6,COCCOCCOC,unique,chemicals
+321,dimethyl disulfide,NRB,624-92-0,CSSC,unique,chemicals
+322,metaldehyde,NRB,108-62-3,CC1OC(C)OC(C)OC(C)O1,unique,chemicals
+323,iodoacetamide,NRB,144-48-9,NC(=O)CI,unique,chemicals
+324,aibn,NRB,78-67-1,CC(C)(N=NC(C)(C)C#N)C#N,unique,chemicals
+325,methyl isothiocyanate,NRB,556-61-6,CN=C=S,unique,chemicals
+326,methylhydrazine,NRB,60-34-4,CNN,unique,chemicals
+327,4-vinylbenzyl chloride,NRB,1592-20-7,ClCc1ccc(C=C)cc1,unique,chemicals
+328,tetrachlorophthalic anhydride,NRB,117-08-8,Clc1c(Cl)c(Cl)c2C(=O)OC(=O)c2c1Cl,unique,chemicals
+329,2-chlorobenzyl chloride,NRB,611-19-8,ClCc1ccccc1Cl,unique,chemicals
+330,"2,6-dimethylaniline",NRB,87-62-7,Cc1cccc(C)c1N,unique,chemicals
+331,o-phenylenediamine,NRB,95-54-5,Nc1ccccc1N,unique,chemicals
+332,m-toluidine,NRB,108-44-1,Cc1cccc(N)c1,unique,chemicals
+333,4-chloroaniline,NRB,106-47-8,Nc1ccc(Cl)cc1,unique,chemicals
+334,3-nitro-o-xylene,NRB,83-41-0,Cc1cccc(c1C)[N+]([O-])=O,unique,chemicals
+335,4-nitrobenzyl chloride,NRB,100-14-1,[O-][N+](=O)c1ccc(CCl)cc1,unique,chemicals
+336,"2,4,6-trichlorophenylhydrazine",NRB,5329-12-4,NNc1c(Cl)cc(Cl)cc1Cl,unique,chemicals
+337,3-tert-butylphenol,NRB,585-34-2,CC(C)(C)c1cccc(O)c1,unique,chemicals
+338,"2,5-Dimethylphenol",NRB,95-87-4,Cc1ccc(C)c(O)c1,unique,chemicals
+339,m-anisidine,NRB,536-90-3,COc1cccc(N)c1,unique,chemicals
+340,4-chloro-2-nitrophenol,NRB,89-64-5,Oc1ccc(Cl)cc1[N+]([O-])=O,unique,chemicals
+341,cumene hydroperoxide,NRB,80-15-9,CC(C)(OO)c1ccccc1,unique,chemicals
+342,2-chlorobenzonitrile,NRB,873-32-5,Clc1ccccc1C#N,unique,chemicals
+343,"1,5-cyclooctadiene",NRB,111-78-4,C\1C\C=C/CC\C=C1,unique,chemicals
+344,"1,3-bis(aminomethyl)cyclohexane",NRB,2579-20-6,NCC1CCCC(CN)C1,unique,chemicals
+345,106-86-5,NRB,106-86-5,OC1CCC(CC1O)C=C,unique,chemicals
+346,dichlorodiphenylsilane,NRB,80-10-4,Cl[Si](Cl)(c1ccccc1)c2ccccc2,unique,chemicals
+347,"1,5-dinitronaphthalene",NRB,605-71-0,[O-][N+](=O)c1cccc2c1cccc2[N+]([O-])=O,unique,chemicals
+348,"1,4-naphthoquinone",NRB,130-15-4,O=C1C=CC(=O)c2ccccc12,unique,chemicals
+349,7417-99-4,NRB,7417-99-4,O=C(Nc1ccc(Cc2ccc(NC(=O)N3CC3)cc2)cc1)N4CC4,unique,chemicals
+350,2-methylimidazole,NRB,693-98-1,Cc1[nH]ccn1,unique,chemicals
+351,2-vinylpyridine,NRB,100-69-6,C=Cc1ccccn1,unique,chemicals
+352,"2,4,8,10-tetraoxaspiro[5.5]undecane-3,9-dipropanamine",NRB,21587-74-6,NCCC[CH]1OC[C]2(CO1)CO[CH](CCCN)OC2,unique,chemicals
+353,dithianon,NRB,3347-22-6,O=C1C2=C(SC(=C(S2)C#N)C#N)C(=O)c3ccccc13,unique,chemicals
+354,4-ethylmorpholine,NRB,100-74-3,CCN1CCOCC1,unique,chemicals
+355,1-piperazineethanamine,NRB,140-31-8,NCCN1CCNCC1,unique,chemicals
+356,"1,2,3,6-tetrahydrophthalimide",NRB,85-40-5,O=C1NC(=O)C2CC=CCC12,unique,chemicals
+357,"2,6-dichloropyridine",NRB,2402-78-0,Clc1cccc(Cl)n1,unique,chemicals
+358,5-chloro-2-methyl-4-isothiazolin-3-one,NRB,26172-55-4,CN1SC(=CC1=O)Cl,unique,chemicals
+359,"1,2-benzisothiazolin-3-one",NRB,2634-33-5,O=C1NSc2ccccc12,unique,chemicals
+360,"1,2-dichloroethane",NRB,107-06-2,ClCCCl,unique,chemicals
+361,o-cymene,NRB,527-84-4,CC(C)c1ccccc1C,unique,chemicals
+362,sulfanilamide,NRB,63-74-1,Nc1ccc(cc1)[S](N)(=O)=O,unique,chemicals
+363,"2,4-dihydroxybenzophenone",NRB,131-56-6,Oc1ccc(c(O)c1)C(=O)c2ccccc2,unique,chemicals
+364,Bis(2-hydroxyphenyl)methane,NRB,1333-16-0,Oc1ccccc1Cc2ccccc2O,unique,PubChem CID 75575
+365,"2,2,4-trimethylpentane",NRB,540-84-1,CC(C)CC(C)(C)C,unique,chemicals
+366,carbon tetrachloride,NRB,56-23-5,ClC(Cl)(Cl)Cl,unique,chemicals
+367,hexachloroethane,NRB,67-72-1,ClC(Cl)(Cl)C(Cl)(Cl)Cl,unique,chemicals
+368,"1,2-dibromotetrafluoroethane",NRB,124-73-2,FC(F)(Br)C(F)(F)Br,unique,chemicals
+369,di-sec-butylamine,NRB,626-23-3,CCC(C)NC(C)CC,unique,chemicals
+370,azodicarboxamide,NRB,123-77-3,NC(=O)N=NC(N)=O,unique,chemicals
+371,Cartap,NRB,15263-53-3,CN(C)C(CSC(N)=O)CSC(N)=O,unique,PubChem CID 27159
+372,tris(2-butoxyethyl) phosphate,NRB,78-51-3,CCCCOCCO[P](=O)(OCCOCCCC)OCCOCCCC,unique,chemicals
+373,tetrabutyltin,NRB,1461-25-2,CCCC[Sn](CCCC)(CCCC)CCCC,unique,chemicals
+374,alpha-methylstyrene,NRB,98-83-9,CC(=C)c1ccccc1,unique,chemicals
+375,"1,2,3-trimethylbenzene",NRB,526-73-8,Cc1cccc(C)c1C,unique,chemicals
+376,Ethylstyrene (mixed isomers),NRB,28106-30-1,CCc1ccccc1C=C,unique,PubChem CID 24218
+377,"1,4-diethylbenzene",NRB,105-05-5,CCc1ccc(CC)cc1,unique,chemicals
+378,m-diethylbenzene,NRB,141-93-5,CCc1cccc(CC)c1,unique,chemicals
+379,divinylbenzene,NRB,1321-74-0,C=Cc1ccccc1C=C,unique,chemicals
+380,(1-bromovinyl)benzene,NRB,98-81-7,BrC(=C)c1ccccc1,unique,chemicals
+381,"benzene, bromoethenyl-",NRB,103-64-0,BrC=Cc1ccccc1,unique,chemicals
+382,"1,3-dichlorobenzene",NRB,541-73-1,Clc1cccc(Cl)c1,unique,chemicals
+383,"1,4-dichlorobenzene",NRB,106-46-7,Clc1ccc(Cl)cc1,unique,chemicals
+384,"1,2-dichlorobenzene",NRB,95-50-1,Clc1ccccc1Cl,unique,chemicals
+385,"1,4-dibromobenzene",NRB,106-37-6,Brc1ccc(Br)cc1,unique,chemicals
+386,"2,4-dichlorotoluene",NRB,95-73-8,Cc1ccc(Cl)cc1Cl,unique,chemicals
+387,"2,6-dichlorotoluene",NRB,118-69-4,Cc1c(Cl)cccc1Cl,unique,chemicals
+388,n-methyl-m-toluidine,NRB,696-44-6,CNc1cccc(C)c1,unique,chemicals
+389,diphenylamine,NRB,122-39-4,N(c1ccccc1)c2ccccc2,unique,chemicals
+390,"2,4-dichloroaniline",NRB,554-00-7,Nc1ccc(Cl)cc1Cl,unique,chemicals
+391,"2,5-dichloroaniline",NRB,95-82-9,Nc1cc(Cl)ccc1Cl,unique,chemicals
+392,4-aminoazobenzene,NRB,60-09-3,Nc1ccc(cc1)N=Nc2ccccc2,unique,chemicals
+393,2-nitroaniline,NRB,88-74-4,Nc1ccccc1[N+]([O-])=O,unique,chemicals
+394,4-chloro-2-nitroaniline,NRB,89-63-4,Nc1ccc(Cl)cc1[N+]([O-])=O,unique,chemicals
+395,"6-chloro-2,4-dinitroaniline",NRB,3531-19-9,Nc1c(Cl)cc(cc1[N+]([O-])=O)[N+]([O-])=O,unique,chemicals
+396,2-chloronitrobenzene,NRB,88-73-3,[O-][N+](=O)c1ccccc1Cl,unique,chemicals
+397,"1,2-Dinitrobenzene",NRB,25154-54-5,[O-][N+](=O)c1ccccc1[N+]([O-])=O,unique,PubChem CID 10707
+398,"3,4-dinitrotoluene",NRB,610-39-9,Cc1ccc(c(c1)[N+]([O-])=O)[N+]([O-])=O,unique,chemicals
+399,"2,3-Dinitrotoluene",NRB,25321-14-6,Cc1ccc(cc1[N+]([O-])=O)[N+]([O-])=O,unique,PubChem CID 11761
+400,2-chloro-4-nitrotoluene,NRB,121-86-8,Cc1ccc(cc1Cl)[N+]([O-])=O,unique,chemicals
+401,5-chloro-2-nitrobenzotrifluoride,NRB,118-83-2,[O-][N+](=O)c1ccc(Cl)cc1C(F)(F)F,unique,chemicals
+402,"1-chloro-2,4-dinitrobenzene",NRB,97-00-7,[O-][N+](=O)c1ccc(Cl)c(c1)[N+]([O-])=O,unique,chemicals
+403,"3,4-dichloronitrobenzene",NRB,99-54-7,[O-][N+](=O)c1ccc(Cl)c(Cl)c1,unique,chemicals
+404,"2,4-dichloronitrobenzene",NRB,611-06-3,[O-][N+](=O)c1ccc(Cl)cc1Cl,unique,chemicals
+405,"1,3-diphenylguanidine",NRB,102-06-7,NC(=N)N(c1ccccc1)c2ccccc2,unique,chemicals
+406,4-isopropenylphenol,NRB,4286-23-1,CC(=C)c1ccc(O)cc1,unique,chemicals
+407,2-sec-butylphenol,NRB,89-72-5,CCC(C)c1ccccc1O,unique,chemicals
+408,4-sec-butylphenol,NRB,99-71-8,CCC(C)c1ccc(O)cc1,unique,chemicals
+409,4-tert-octylphenol,NRB,140-66-9,CC(C)(C)CC(C)(C)c1ccc(O)cc1,unique,chemicals
+410,2-Dodecylphenol,NRB,27193-86-8,CCCCCCCCCCCCc1ccccc1O,unique,NCI Chemical Identifier Resolver
+411,"2,4-di-tert-pentylphenol",NRB,120-95-6,CCC(C)(C)c1ccc(O)c(c1)C(C)(C)CC,unique,chemicals
+412,"2,4-di-tert-butylphenol",NRB,96-76-4,CC(C)(C)c1ccc(O)c(c1)C(C)(C)C,unique,chemicals
+413,propofol,NRB,2078-54-8,CC(C)c1cccc(C(C)C)c1O,unique,chemicals
+414,2-tert-butyl-4-methylphenol,NRB,2409-55-4,Cc1ccc(O)c(c1)C(C)(C)C,unique,chemicals
+415,thymol,NRB,89-83-8,CC(C)c1ccc(C)cc1O,unique,chemicals
+416,"2,6-di-tert-butyl-4-ethylphenol",NRB,4130-42-1,CCc1cc(c(O)c(c1)C(C)(C)C)C(C)(C)C,unique,chemicals
+417,"3,5-di-tert-butyl-4-hydroxybenzyl alcohol",NRB,88-26-6,CC(C)(C)c1cc(CO)cc(c1O)C(C)(C)C,unique,chemicals
+418,4-benzylphenol,NRB,101-53-1,Oc1ccc(Cc2ccccc2)cc1,unique,chemicals
+419,,NRB,67557-76-0,CCC(C)c1ccc(OCC2CO2)cc1,unique,
+420,"1,2-Dibutoxybenzene",NRB,20367-35-5,CCCCOc1ccccc1OCCCC,unique,PubChem CID 573698
+421,Butylated Hydroxyanisole,NRB,25013-16-5,COc1ccc(O)c(c1)C(C)(C)C,unique,PubChem CID 8456
+422,2-nitroanisole,NRB,91-23-6,COc1ccccc1[N+]([O-])=O,unique,chemicals
+423,4-methyl-3-nitrophenol,NRB,2042-14-0,Cc1ccc(O)cc1[N+]([O-])=O,unique,chemicals
+424,3-methyl-4-nitrophenol,NRB,2581-34-2,Cc1cc(O)ccc1[N+]([O-])=O,unique,chemicals
+425,2-methyl-5-nitrophenol,NRB,5428-54-6,Cc1ccc(cc1O)[N+]([O-])=O,unique,chemicals
+426,dinoseb,NRB,88-85-7,CCC(C)c1cc(cc(c1O)[N+]([O-])=O)[N+]([O-])=O,unique,chemicals
+427,2-chlorophenol,NRB,95-57-8,Oc1ccccc1Cl,unique,chemicals
+428,3-chlorophenol,NRB,108-43-0,Oc1cccc(Cl)c1,unique,chemicals
+429,4-bromophenol,NRB,106-41-2,Oc1ccc(Br)cc1,unique,chemicals
+430,3-bromophenol,NRB,591-20-8,Oc1cccc(Br)c1,unique,chemicals
+431,2-bromophenol,NRB,95-56-7,Oc1ccccc1Br,unique,chemicals
+432,1-Chloro-4-(((3-iodo-2-propynyl)oxy)methoxy)benzene,NRB,29772-02-9,Clc1ccc(OCOCC#CI)cc1,unique,PubChem CID 122471
+433,4-chloro-3-methylphenol,NRB,59-50-7,Cc1cc(O)ccc1Cl,unique,chemicals
+434,"2,4-dichlorophenol",NRB,120-83-2,Oc1ccc(Cl)cc1Cl,unique,chemicals
+435,"2,4-dibromophenol",NRB,615-58-7,Oc1ccc(Br)cc1Br,unique,chemicals
+436,"2,3-dichlorophenol",NRB,576-24-9,Oc1cccc(Cl)c1Cl,unique,chemicals
+437,"2,6-dichlorophenol",NRB,87-65-0,Oc1c(Cl)cccc1Cl,unique,chemicals
+438,"3,4-dichlorophenol",NRB,95-77-2,Oc1ccc(Cl)c(Cl)c1,unique,chemicals
+439,"3,5-dichlorophenol",NRB,591-35-5,Oc1cc(Cl)cc(Cl)c1,unique,chemicals
+440,"2,4-dichloro-6-nitrophenol",NRB,609-89-2,Oc1c(Cl)cc(Cl)cc1[N+]([O-])=O,unique,chemicals
+441,benzyl ether,NRB,103-50-4,C(OCc1ccccc1)c2ccccc2,unique,chemicals
+442,benzophenone,NRB,119-61-9,O=C(c1ccccc1)c2ccccc2,unique,chemicals
+443,terephthalonitrile,NRB,623-26-7,N#Cc1ccc(cc1)C#N,unique,chemicals
+444,chlorothalonil,NRB,1897-45-6,Clc1c(Cl)c(C#N)c(Cl)c(C#N)c1Cl,unique,chemicals
+445,linuron,NRB,330-55-2,CON(C)C(=O)Nc1ccc(Cl)c(Cl)c1,unique,chemicals
+446,Sulcofuron,NRB,24019-05-4,O[S](=O)(=O)c1cc(Cl)ccc1Oc2ccc(Cl)cc2NC(=O)Nc3ccc(Cl)c(Cl)c3,unique,PubChem CID 62506
+447,fenobucarb,NRB,3766-81-2,CCC(C)c1ccccc1OC(=O)NC,unique,chemicals
+448,isoprocarb,NRB,2631-40-5,CNC(=O)Oc1ccccc1C(C)C,unique,chemicals
+449,"2,4-diisocyanato-1-methylbenzene",NRB,584-84-9,Cc1ccc(cc1N=C=O)N=C=O,unique,chemicals
+450,ethylcyclohexane,NRB,1678-91-7,CCC1CCCCC1,unique,chemicals
+451,cyclohexane,NRB,110-82-7,C1CCCCC1,unique,chemicals
+452,cyclohexene,NRB,110-83-8,C1CCC=CC1,unique,chemicals
+453,"1,2,3,4,5-pentabromo-6-chlorocyclohexane",NRB,87-84-3,ClC1C(Br)C(Br)C(Br)C(Br)C1Br,unique,chemicals
+454,chlorocyclohexane,NRB,542-18-7,ClC1CCCCC1,unique,chemicals
+455,"1,2,5,6-tetrabromocyclooctane",NRB,3194-57-8,BrC1CCC(Br)C(Br)CCC1Br,unique,chemicals
+456,Tributyltin pentachlorophenate,NRB,3644-38-0,CCCC[Sn](CCCC)(CCCC)Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,unique,PubChem CID 16683945
+457,fenitrothion,NRB,122-14-5,CO[P](=S)(OC)Oc1ccc(c(C)c1)[N+]([O-])=O,unique,chemicals
+458,pentabromophenol,NRB,608-71-9,Oc1c(Br)c(Br)c(Br)c(Br)c1Br,unique,chemicals
+459,"3,5-bis-tert-butylsalicylic acid",NRB,19715-19-6,CC(C)(C)c1cc(C(O)=O)c(O)c(c1)C(C)(C)C,unique,chemicals
+460,tetrachlorovinphos,NRB,961-11-5,CO[P](=O)(OC)OC(=CCl)c1cc(Cl)c(Cl)cc1Cl,unique,chemicals
+461,4-ethylbiphenyl,NRB,5707-44-8,CCc1ccc(cc1)c2ccccc2,unique,chemicals
+462,Dimethyl(1-phenylethyl)benzene,NRB,40766-31-2,CC(c1ccccc1)c2cccc(C)c2C,unique,PubChem CID 3033855
+463,"4,4'-methylenedianiline",NRB,101-77-9,Nc1ccc(Cc2ccc(N)cc2)cc1,unique,chemicals
+464,"4,4'-cyclohexylidenebisphenol",NRB,843-55-0,Oc1ccc(cc1)C2(CCCCC2)c3ccc(O)cc3,unique,chemicals
+465,dichlorophen,NRB,97-23-4,Oc1ccc(Cl)cc1Cc2cc(Cl)ccc2O,unique,chemicals
+466,hexachlorophene,NRB,70-30-4,Oc1c(Cl)cc(Cl)c(Cl)c1Cc2c(O)c(Cl)cc(Cl)c2Cl,unique,chemicals
+467,"4,4'-methylenebis(2-chloroaniline)",NRB,101-14-4,Nc1ccc(Cc2ccc(N)c(Cl)c2)cc1Cl,unique,chemicals
+468,119-47-1,NRB,119-47-1,Cc1cc(Cc2cc(C)cc(c2O)C(C)(C)C)c(O)c(c1)C(C)(C)C,unique,chemicals
+469,6864-37-5,NRB,6864-37-5,CC1CC(CCC1N)CC2CCC(N)C(C)C2,unique,chemicals
+470,bisphenol a,NRB,80-05-7,CC(C)(c1ccc(O)cc1)c2ccc(O)cc2,unique,chemicals
+471,octabenzone,NRB,1843-05-6,CCCCCCCCOc1ccc(c(O)c1)C(=O)c2ccccc2,unique,chemicals
+472,chlorobenzilate,NRB,510-15-6,CCOC(=O)C(O)(c1ccc(Cl)cc1)c2ccc(Cl)cc2,unique,chemicals
+473,tetrabromobisphenol a,NRB,79-94-7,CC(C)(c1cc(Br)c(O)c(Br)c1)c2cc(Br)c(O)c(Br)c2,unique,chemicals
+474,1-naphthylamine,NRB,134-32-7,Nc1cccc2ccccc12,unique,chemicals
+475,"1,5-diaminonaphthalene",NRB,2243-62-1,Nc1cccc2c(N)cccc12,unique,chemicals
+476,"1,8-diaminonaphthalene",NRB,479-27-6,Nc1cccc2cccc(N)c12,unique,chemicals
+477,n-phenyl-2-naphthylamine,NRB,135-88-6,N(c1ccccc1)c2ccc3ccccc3c2,unique,chemicals
+478,"2,4-dichloro-1-naphthol",NRB,2050-76-2,Oc1c(Cl)cc(Cl)c2ccccc12,unique,chemicals
+479,"1,2,3,4-tetrahydronaphthalene",NRB,119-64-2,C1CCc2ccccc2C1,unique,chemicals
+480,"3a,4,7,7a-tetrahydroindene",NRB,3048-65-5,C1C=CCC2C=CCC12,unique,chemicals
+481,5-ethylidene-2-norbornene,NRB,16219-75-3,C\C=C1/CC2CC1C=C2,unique,chemicals
+482,dicyclopentadiene,NRB,77-73-6,C1C=CC2C3CC(C=C3)C12,unique,chemicals
+483,1-aminoanthraquinone,NRB,82-45-1,Nc1cccc2C(=O)c3ccccc3C(=O)c12,unique,chemicals
+484,"4,4'-biphenol",NRB,92-88-6,Oc1ccc(cc1)c2ccc(O)cc2,unique,chemicals
+485,"2,4-Diphenyl-4-methyl-1-pentene",NRB,6362-80-7,CC(C)(CC(=C)c1ccccc1)c2ccccc2,unique,chemicals
+486,"2,2'-((3,3',5,5'-Tetramethyl-(1,1'-biphenyl)-4,4'-diyl)-bis(oxymethylene))-bis-oxirane",NRB,85954-11-6,Cc1cc(cc(C)c1OCC2CO2)c3cc(C)c(OCC4CO4)c(C)c3,unique,PubChem CID 10970275
+487,2-phenylindole,NRB,948-65-2,[nH]1c2ccccc2cc1c3ccccc3,unique,chemicals
+488,carbendazim,NRB,10605-21-7,COC(=O)Nc1[nH]c2ccccc2n1,unique,chemicals
+489,6-nitrobenzimidazole,NRB,94-52-0,[O-][N+](=O)c1ccc2[nH]cnc2c1,unique,chemicals
+490,4-vinylpyridine,NRB,100-43-6,C=Cc1ccncc1,unique,chemicals
+491,2-aminopyridine,NRB,504-29-0,Nc1ccccn1,unique,chemicals
+492,4-aminopyridine,NRB,504-24-5,Nc1ccncc1,unique,chemicals
+493,3-aminopyridine,NRB,462-08-8,Nc1cccnc1,unique,chemicals
+494,8-hydroxyquinoline,NRB,148-24-3,Oc1cccc2cccnc12,unique,chemicals
+495,phenothiazine,NRB,92-84-2,N1c2ccccc2Sc3ccccc13,unique,chemicals
+496,diazinon,NRB,333-41-5,CCO[P](=S)(OCC)Oc1cc(C)nc(n1)C(C)C,unique,chemicals
+497,basic yellow 2,NRB,2465-27-2,CN(C)c1ccc(cc1)C(=N)c2ccc(cc2)N(C)C,unique,chemicals
+498,superdavloxan,NRB,21564-17-0,N#CSCSc1sc2ccccc2n1,unique,chemicals
+499,"spiro(isobenzofuran-1(3h),9'-(9h)xanthen)-3-one, 6'-(cyclohexylmethylamino)-3'-methyl-2'-(phenylamino)-",NRB,55250-84-5,CN(C1CCCCC1)c2ccc3c(Oc4cc(C)c(Nc5ccccc5)cc4C36OC(=O)c7ccccc67)c2,unique,chemicals
+500,ametryn,NRB,834-12-8,CCNc1nc(NC(C)C)nc(SC)n1,unique,chemicals
+501,2-aminobiphenyl,NRB,90-41-5,Nc1ccccc1c2ccccc2,unique,chemicals
+502,4-chlorobenzhydryl chloride,NRB,134-83-8,ClC(c1ccccc1)c2ccc(Cl)cc2,unique,chemicals
+503,thiophene,NRB,110-02-1,s1cccc1,unique,chemicals
+504,"1,1,1-trichloroethane",NRB,71-55-6,CC(Cl)(Cl)Cl,unique,chemicals
+505,Pentaerythrityl Tetraethylhexanoate,NRB,7299-99-2,CCCCC(CC)C(=O)OCC(COC(=O)C(CC)CCCC)(COC(=O)C(CC)CCCC)COC(=O)C(CC)CCCC,unique,PubChem CID 110956
+506,octadecyl isocyanate,NRB,112-96-9,CCCCCCCCCCCCCCCCCCN=C=O,unique,chemicals
+507,thiosemicarbazide,NRB,79-19-6,NNC(N)=S,unique,chemicals
+508,"1,3-bis(trifluoromethyl)benzene",NRB,402-31-3,FC(F)(F)c1cccc(c1)C(F)(F)F,unique,chemicals
+509,3-nitroaniline,NRB,99-09-2,Nc1cccc(c1)[N+]([O-])=O,unique,chemicals
+510,2-nitrophenol,NRB,88-75-5,Oc1ccccc1[N](=O)=O,unique,chemicals
+511,4-nitroanisole,NRB,100-17-4,COc1ccc(cc1)[N+]([O-])=O,unique,chemicals
+512,4-methyl-2-nitrophenol,NRB,119-33-5,Cc1ccc(O)c(c1)[N+]([O-])=O,unique,chemicals
+513,"2,4-dichlorophenoxyacetic acid",NRB,94-75-7,OC(=O)COc1ccc(Cl)cc1Cl,unique,chemicals
+514,n-butylbenzenesulfonamide,NRB,3622-84-2,CCCCN[S](=O)(=O)c1ccccc1,unique,chemicals
+515,"3,3'-sulfonyldianiline",NRB,599-61-1,Nc1cccc(c1)[S](=O)(=O)c2cccc(N)c2,unique,chemicals
+516,diuron,NRB,330-54-1,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,unique,chemicals
+517,"1,2-bis(2-chlorophenyl)hydrazine",NRB,782-74-1,Clc1ccccc1NNc2ccccc2Cl,unique,chemicals
+518,fluorene,NRB,86-73-7,C1c2ccccc2c3ccccc13,unique,chemicals
+519,Fluorofolpet,NRB,719-96-0,FC(Cl)(Cl)SN1C(=O)c2ccccc2C1=O,unique,PubChem CID 69755
+520,crystal violet lactone,NRB,1552-42-7,CN(C)c1ccc(cc1)C2(OC(=O)c3cc(ccc23)N(C)C)c4ccc(cc4)N(C)C,unique,chemicals
+521,Tinuvin,NRB,3896-11-5,Cc1cc(n2nc3ccc(Cl)cc3n2)c(O)c(c1)C(C)(C)C,unique,PubChem CID 62531
+522,4-isobutylmorpholine,NRB,10315-98-7,CC(C)CN1CCOCC1,unique,chemicals
+523,propylthiouracil,NRB,51-52-5,CCCC1=CC(=O)NC(=S)N1,unique,chemicals
+524,indigo,NRB,482-89-3,O=C1\C(Nc2ccccc12)=C\3Nc4ccccc4C3=O,unique,chemicals
+525,"1H-Indene-1,3(2H)-dione, 2-(4-bromo-3-hydroxy-2-quinolinyl)-",NRB,10319-14-9,Oc1c(Br)c2ccccc2nc1C3C(=O)c4ccccc4C3=O,unique,PubChem CID 25152
+526,"Propanenitrile, 3,3'-[[4-[2-(2,6-dichloro-4-nitrophenyl)diazenyl]phenyl]imino]bis-",NRB,71767-67-4,[O-][N+](=O)c1cc(Cl)c(N=Nc2ccc(cc2)N(CCC#N)CCC#N)c(Cl)c1,unique,PubChem CID 106138
+527,Disperse Red 354,NRB,61968-52-3,CCC(=O)Nc1cc(ccc1N=Nc2ccc(cc2Cl)[N](=O)=O)N(CCOC(C)=O)CCOC(C)=O,unique,PubChem CID 73749
+528,"9,10-Anthracenedione, 1-amino-2-(4-bromophenoxy)-4-hydroxy-",NRB,59722-76-8,Nc1c(Oc2ccc(Br)cc2)cc(O)c3C(=O)c4ccccc4C(=O)c13,unique,PubChem CID 108817
+529,,NRB,12217-77-5,Oc1ccc(Nc2ccccc2)c3C(=O)c4c(c(O)ccc4[N+]([O-])=O)C(=O)c13,unique,
+530,"2,2,4-trimethyl-1H-quinoline",NRB,26780-96-1,CC1=CC(C)(C)Nc2ccccc12,unique,NCI Chemical Identifier Resolver
+531,chloroform,NRB,67-66-3,ClC(Cl)Cl,unique,chemicals
+532,"1,2-dibromoethane",NRB,106-93-4,BrCCBr,unique,chemicals
+533,"1,2,3-trichloropropane",NRB,96-18-4,ClCC(Cl)CCl,unique,chemicals
+534,n-ethylaniline,NRB,103-69-5,CCNc1ccccc1,unique,chemicals
+535,isophoronediamine,NRB,2855-13-2,CC1(C)CC(N)CC(C)(CN)C1,unique,chemicals
+536,"2,6-naphthalenedicarboxylic acid",NRB,1141-38-4,OC(=O)c1ccc2cc(ccc2c1)C(O)=O,unique,chemicals
+537,2-mercaptobenzimidazole,NRB,583-39-1,S=C1Nc2ccccc2N1,unique,chemicals
+538,dibenzothiophene,NRB,132-65-0,s1c2ccccc2c3ccccc13,unique,chemicals
+539,2-aminothiazole,NRB,96-50-4,Nc1sccn1,unique,chemicals
+540,phenobarbital,NRB,50-06-6,CCC1(C(=O)NC(=O)NC1=O)c2ccccc2,unique,chemicals
+541,"2,2,4,4,6,8,8-heptamethylnonane",NRB,4390-04-9,CC(CC(C)(C)C)CC(C)(C)CC(C)(C)C,unique,chemicals
+542,tert-butylamine,NRB,75-64-9,CC(C)(C)N,unique,chemicals
+543,"n,n-dimethylethylenediamine",NRB,108-00-9,CN(C)CCN,unique,chemicals
+544,diethylenetriamine,NRB,111-40-0,NCCNCCN,unique,chemicals
+545,triethylenetetramine,NRB,112-24-3,NCCNCCNCCN,unique,chemicals
+546,tert-butyl hydroperoxide,NRB,75-91-2,CC(C)(C)OO,unique,chemicals
+547,2-(2-aminoethylamino)ethanol,NRB,111-41-1,NCCNCCO,unique,chemicals
+548,octadecanethiol,NRB,2885-00-9,CCCCCCCCCCCCCCCCCCS,unique,chemicals
+549,cyanoguanidine,NRB,461-58-5,NC(N)=NC#N,unique,chemicals
+550,Trilauryl trithiophosphite,NRB,1656-63-9,CCCCCCCCCCCCSP(SCCCCCCCCCCCC)SCCCCCCCCCCCC,unique,PubChem CID 74256
+551,triethyl phosphate,NRB,78-40-0,CCO[P](=O)(OCC)OCC,unique,chemicals
+552,trimethyl phosphate,NRB,512-56-1,CO[P](=O)(OC)OC,unique,chemicals
+553,tris(2-ethylhexyl) phosphate,NRB,78-42-2,CCCCC(CC)CO[P](=O)(OCC(CC)CCCC)OCC(CC)CCCC,unique,chemicals
+554,trihexylchlorosilane,NRB,3634-67-1,CCCCCC[Si](Cl)(CCCCCC)CCCCCC,unique,chemicals
+555,"2,4-diaminotoluene",NRB,95-80-7,Cc1ccc(N)cc1N,unique,chemicals
+556,"2,5-dimethylaniline",NRB,95-78-3,Cc1ccc(C)c(N)c1,unique,chemicals
+557,tetra-base,NRB,101-61-1,CN(C)c1ccc(Cc2ccc(cc2)N(C)C)cc1,unique,chemicals
+558,3-(dimethylamino)benzoic acid,NRB,99-64-9,CN(C)c1cccc(c1)C(O)=O,unique,chemicals
+559,3-nitrophthalic acid,NRB,603-11-2,OC(=O)c1cccc(c1C(O)=O)[N+]([O-])=O,unique,chemicals
+560,tetraalkofen bpe,NRB,6683-19-8,CC(C)(C)c1cc(CCC(=O)OCC(COC(=O)CCc2cc(c(O)c(c2)C(C)(C)C)C(C)(C)C)(COC(=O)CCc3cc(c(O)c(c3)C(C)(C)C)C(C)(C)C)COC(=O)CCc4cc(c(O)c(c4)C(C)(C)C)C(C)(C)C)cc(c1O)C(C)(C)C,unique,chemicals
+561,2-amino-5-methylbenzenesulfonic acid,NRB,88-44-8,Cc1ccc(N)c(c1)[S](O)(=O)=O,unique,chemicals
+562,C Amine,NRB,88-53-9,Cc1cc(N)c(cc1Cl)[S](O)(=O)=O,unique,PubChem CID 6936
+563,"4,4'-sulfonyldiphenol",NRB,80-09-1,Oc1ccc(cc1)[S](=O)(=O)c2ccc(O)cc2,unique,chemicals
+564,19438-60-9,NRB,19438-60-9,CC1CCC2C(C1)C(=O)OC2=O,unique,chemicals
+565,"1,3-dicyclohexylthiourea",NRB,1212-29-9,S=C(NC1CCCCC1)NC2CCCCC2,unique,chemicals
+566,chlorotriphenylsilane,NRB,76-86-8,Cl[Si](c1ccccc1)(c2ccccc2)c3ccccc3,unique,chemicals
+567,decabromodiphenyl oxide,NRB,1163-19-5,Brc1c(Br)c(Br)c(Oc2c(Br)c(Br)c(Br)c(Br)c2Br)c(Br)c1Br,unique,chemicals
+568,antioxidant 40,NRB,1709-70-2,Cc1c(Cc2cc(c(O)c(c2)C(C)(C)C)C(C)(C)C)c(C)c(Cc3cc(c(O)c(c3)C(C)(C)C)C(C)(C)C)c(C)c1Cc4cc(c(O)c(c4)C(C)(C)C)C(C)(C)C,unique,chemicals
+569,"Benzenamine, 4-(1-methyl-1-phenylethyl)-N-[4-(1-methyl-1-phenylethyl)phenyl]-",NRB,10081-67-1,CC(C)(c1ccccc1)c2ccc(Nc3ccc(cc3)C(C)(C)c4ccccc4)cc2,unique,PubChem CID 82343
+570,benzilic acid,NRB,76-93-7,OC(=O)C(O)(c1ccccc1)c2ccccc2,unique,chemicals
+571,"4,4'-diamino-2,2'-stilbenedisulfonic acid",NRB,81-11-8,Nc1ccc(\C=C\c2ccc(N)cc2[S](O)(=O)=O)c(c1)[S](O)(=O)=O,unique,chemicals
+572,"6,7-Dichloro-1H,3H-naphtho[1,8-cd]pyran-1,3-dione",NRB,7267-14-3,OC(=O)c1ccc(Cl)c2c(Cl)ccc(C(=O)OC(=O)c3ccc(Cl)c4c(Cl)ccc(C(O)=O)c34)c12,unique,PubChem CID 4091816
+573,chlorendic acid,NRB,115-28-6,OC(=O)C1C(C(O)=O)C2(Cl)C(=C(Cl)C1(Cl)C2(Cl)Cl)Cl,unique,chemicals
+574,"4-Isopropyl-7-methyl-3a,4,7,7a-tetrahydro-4,7-ethanoisobenzofuran-1,3-dione",NRB,3733-79-7,CC(C)C1=CC2C(C)CC1C3C2C(=O)OC3=O,unique,PubChem CID 3092153
+575,acenaphthene,NRB,83-32-9,C1Cc2cccc3cccc1c23,unique,chemicals
+576,2-Amino-5-(4-amino-3-chloro-5-sulfophenyl)-3-chlorobenzenesulfonic acid,NRB,123251-96-7,Nc1c(Cl)cc(cc1[S](O)(=O)=O)c2cc(Cl)c(N)c(c2)[S](O)(=O)=O,unique,PubChem CID 57483459
+577,1-naphthylacetic acid,NRB,86-87-3,OC(=O)Cc1cccc2ccccc12,unique,chemicals
+578,"cis-N-(1,1,2,2-Tetrachloroethylthio)-4-cyclohexene-1,2-dicarboximide",NRB,2939-80-2,ClC(Cl)C(Cl)(Cl)SN1C(=O)C2CC=CCC2C1=O,unique,PubChem CID 16760159
+579,"3-amino-1,2,4-triazole",NRB,61-82-5,Nc1[nH]cnn1,unique,chemicals
+580,"2,2,6,6-tetramethyl-4-piperidinol",NRB,2403-88-5,CC1(C)CC(O)CC(C)(C)N1,unique,chemicals
+581,thiuram mt,NRB,120-54-7,S=C(SSSSC(=S)N1CCCCC1)N2CCCCC2,unique,chemicals
+582,"1,4-dioxane",NRB,123-91-1,C1COCCO1,unique,chemicals
+583,melamine,NRB,108-78-1,Nc1nc(N)nc(N)n1,unique,chemicals
+584,cyanuric acid,NRB,108-80-5,O=C1NC(=O)NC(=O)N1,unique,chemicals
+585,"Tris(3,5-di-tert-butyl-4-hydroxybenzyl) isocyanurate",NRB,27676-62-6,CC(C)(C)c1cc(CN2C(=O)N(Cc3cc(c(O)c(c3)C(C)(C)C)C(C)(C)C)C(=O)N(Cc4cc(c(O)c(c4)C(C)(C)C)C(C)(C)C)C2=O)cc(c1O)C(C)(C)C,unique,PubChem CID 93115
+586,"1,8-diazabicyclo[5.4.0]undec-7-ene",NRB,6674-22-2,C1CCN2CCCN=C2CC1,unique,chemicals
+587,triethylenediamine,NRB,280-57-9,C1CN2CCN1CC2,unique,chemicals
+588,naphthol as-g,NRB,91-96-3,CC(=O)CC(=O)Nc1ccc(cc1C)c2ccc(NC(=O)CC(C)=O)c(C)c2,unique,chemicals
+589,"2-(N-(2-acetyloxyethyl)-3-benzamido-4-((6-chloro-1,3-benzothiazol-2-yl)diazenyl)anilino)ethyl acetate",NRB,26630-87-5,CC(=O)OCCN(CCOC(C)=O)c1ccc(N=Nc2sc3cc(Cl)ccc3n2)c(NC(=O)c4ccccc4)c1,unique,PubChem CID 90470674
+590,diarylanilide yellow,NRB,6358-85-6,CC(=O)C(N=Nc1ccc(cc1Cl)c2ccc(N=NC(C(C)=O)C(=O)Nc3ccccc3)c(Cl)c2)C(=O)Nc4ccccc4,unique,chemicals
+591,pigment red 3,NRB,2425-85-6,Cc1ccc(N=Nc2c(O)ccc3ccccc23)c(c1)[N+]([O-])=O,unique,chemicals
+592,tetrachlorophthalimide,NRB,1571-13-7,Clc1c(Cl)c(Cl)c2C(=O)NC(=O)c2c1Cl,unique,chemicals
+593,2-(2-Chlorophenyl)oxirane,NRB,62717-50-4,Clc1ccccc1C2CO2,unique,PubChem CID 560709
+594,tranexamic acid,NRB,1197-18-8,NCC1CCC(CC1)C(O)=O,unique,chemicals
+595,hydrazine,NRB,302-01-2,NN,unique,chemicals
+596,4-methyl-1-pentene,NRB,691-37-2,CC(C)CC=C,unique,chemicals
+597,"1,8-dichlorooctane",NRB,2162-99-4,ClCCCCCCCCCl,unique,chemicals
+598,"1,2,2,3-tetrachloropropane",NRB,13116-53-5,ClCC(Cl)(Cl)CCl,unique,chemicals
+599,"1,1,2-trichlorotrifluoroethane",NRB,76-13-1,FC(F)(Cl)C(F)(Cl)Cl,unique,chemicals
+600,trichloroethylene,NRB,79-01-6,ClC=C(Cl)Cl,unique,chemicals
+601,tributylamine,NRB,102-82-9,CCCCN(CCCC)CCCC,unique,chemicals
+602,111-18-2,NRB,111-18-2,CN(C)CCCCCCN(C)C,unique,chemicals
+603,"n,n-diethylhydroxylamine",NRB,3710-84-7,CCN(O)CC,unique,chemicals
+604,neopentyl glycol,NRB,126-30-7,CC(C)(CO)CO,unique,chemicals
+605,trimethylolpropane,NRB,77-99-6,CCC(CO)(CO)CO,unique,chemicals
+606,2-(tert-butylamino)ethanol,NRB,4620-70-6,CC(C)(C)NCCO,unique,chemicals
+607,2-(diethylamino)ethanol,NRB,100-37-8,CCN(CC)CCO,unique,chemicals
+608,"2-amino-2-ethyl-1,3-propanediol",NRB,115-70-8,CCC(N)(CO)CO,unique,chemicals
+609,2-(dibutylamino)ethanol,NRB,102-81-8,CCCCN(CCO)CCCC,unique,chemicals
+610,butyl ether,NRB,142-96-1,CCCCOCCCC,unique,chemicals
+611,varox,NRB,78-63-7,CC(C)(C)OOC(C)(C)CCC(C)(C)OOC(C)(C)C,unique,chemicals
+612,dipentaerythritol,NRB,126-58-9,OCC(CO)(CO)COCC(CO)(CO)CO,unique,chemicals
+613,tripropylene glycol,NRB,24800-44-0,CC(O)COC(C)COC(C)CO,unique,chemicals
+614,plastflow,NRB,110-30-5,CCCCCCCCCCCCCCCCCC(=O)NCCNC(=O)CCCCCCCCCCCCCCCCC,unique,chemicals
+615,adipic dihydrazide,NRB,1071-93-8,NNC(=O)CCCCC(=O)NN,unique,chemicals
+616,"2,3-dibromosuccinic acid",NRB,526-78-3,OC(=O)C(Br)C(Br)C(O)=O,unique,chemicals
+617,nitrilotriacetic acid,NRB,139-13-9,OC(=O)CN(CC(O)=O)CC(O)=O,unique,chemicals
+618,diethyl dithiophosphate,NRB,298-06-6,CCO[P]([S-])(=S)OCC,unique,chemicals
+619,hexamethylphosphoramide,NRB,680-31-9,CN(C)[P](=O)(N(C)C)N(C)C,unique,chemicals
+620,"tris(2,3-dibromopropyl) phosphate",NRB,126-72-7,BrCC(Br)CO[P](=O)(OCC(Br)CBr)OCC(Br)CBr,unique,chemicals
+621,dibutyl hydrogen phosphate,NRB,107-66-4,CCCCO[P](O)(=O)OCCCC,unique,chemicals
+622,tributyltin oxide,NRB,56-35-9,CCCC[Sn](CCCC)(CCCC)O[Sn](CCCC)(CCCC)CCCC,unique,chemicals
+623,tri-n-butyltin acetate,NRB,56-36-0,CCCC[Sn](CCCC)(CCCC)OC(C)=O,unique,chemicals
+624,tetraoctylstannane,NRB,3590-84-9,CCCCCCCC[Sn](CCCCCCCC)(CCCCCCCC)CCCCCCCC,unique,chemicals
+625,triallylamine,NRB,102-70-5,C=CCN(CC=C)CC=C,unique,chemicals
+626,di(trimethylolpropane),NRB,23235-61-2,CCC(CO)(CO)COCC(CC)(CO)CO,unique,chemicals
+627,bis(4-chlorophenyl) sulfone,NRB,80-07-9,Clc1ccc(cc1)[S](=O)(=O)c2ccc(Cl)cc2,unique,chemicals
+628,"2,3,6-trichlorobenzoic acid",NRB,50-31-7,OC(=O)c1c(Cl)ccc(Cl)c1Cl,unique,chemicals
+629,"n,n-dimethylaniline",NRB,121-69-7,CN(C)c1ccccc1,unique,chemicals
+630,"2,3-dimethylaniline",NRB,87-59-2,Cc1cccc(N)c1C,unique,chemicals
+631,"3,5-dimethylaniline",NRB,108-69-0,Cc1cc(C)cc(N)c1,unique,chemicals
+632,n-ethyl-p-toluidine,NRB,622-57-1,CCNc1ccc(C)cc1,unique,chemicals
+633,n-methyl-o-toluidine,NRB,611-21-2,CNc1ccccc1C,unique,chemicals
+634,"n-(1,3-dimethylbutyl)-n'-phenyl-p-phenylenediamine",NRB,793-24-8,CC(C)CC(C)Nc1ccc(Nc2ccccc2)cc1,unique,chemicals
+635,cyzone,NRB,101-72-4,CC(C)Nc1ccc(Nc2ccccc2)cc1,unique,chemicals
+636,"n,n-diglycidylaniline",NRB,2095-06-9,C1OC1CN(CC2CO2)c3ccccc3,unique,chemicals
+637,m-phenylenediamine,NRB,108-45-2,Nc1cccc(N)c1,unique,chemicals
+638,3-chloroaniline,NRB,108-42-9,Nc1cccc(Cl)c1,unique,chemicals
+639,2-chloroaniline,NRB,95-51-2,Nc1ccccc1Cl,unique,chemicals
+640,4-isopropylaniline,NRB,99-88-7,CC(C)c1ccc(N)cc1,unique,chemicals
+641,diglycidyl-o-toluidine,NRB,40027-50-7,Cc1ccccc1N(CC2CO2)CC3CO3,unique,chemicals
+642,3-nitrotoluene,NRB,99-08-1,Cc1cccc(c1)[N+]([O-])=O,unique,chemicals
+643,2-nitrotoluene,NRB,88-72-2,Cc1ccccc1[N+]([O-])=O,unique,chemicals
+644,4-nitrotoluene,NRB,99-99-0,Cc1ccc(cc1)[N+]([O-])=O,unique,chemicals
+645,"2,6-Dimethylphenol",NRB,576-26-1,Cc1cccc(C)c1O,unique,chemicals
+646,"2,3,6-trimethylphenol",NRB,2416-94-6,Cc1ccc(C)c(O)c1C,unique,chemicals
+647,2-methoxy-5-methylaniline,NRB,120-71-8,COc1ccc(C)cc1N,unique,chemicals
+648,3-phenoxytoluene,NRB,3586-14-9,Cc1cccc(Oc2ccccc2)c1,unique,chemicals
+649,"N-[4-({2-[2,4-bis(2-methylbutan-2-yl)phenoxy]butanoyl}amino)-2-hydroxyphenyl]-2,2,3,3,4,4,4-heptafluorobutanamide",NRB,346-10-1,CCC(Oc1ccc(cc1C(C)(C)CC)C(C)(C)CC)C(=O)Nc2ccc(NC(=O)C(F)(F)C(F)(F)C(F)(F)F)c(O)c2,unique,PubChem CID 3920522
+650,celogen,NRB,80-51-3,NN[S](=O)(=O)c1ccc(Oc2ccc(cc2)[S](=O)(=O)NN)cc1,unique,chemicals
+651,mcpa,NRB,94-74-6,Cc1cc(Cl)ccc1OCC(O)=O,unique,chemicals
+652,96-69-5,NRB,96-69-5,Cc1cc(O)c(cc1Sc2cc(c(O)cc2C)C(C)(C)C)C(C)(C)C,unique,chemicals
+653,4-(diethylamino)benzaldehyde,NRB,120-21-8,CCN(CC)c1ccc(C=O)cc1,unique,chemicals
+654,tetrachlorophthalonitrile,NRB,1953-99-7,Clc1c(Cl)c(Cl)c(C#N)c(C#N)c1Cl,unique,chemicals
+655,p-toluenesulfonamide,NRB,70-55-3,Cc1ccc(cc1)[S](N)(=O)=O,unique,chemicals
+656,2-methyl-5-nitrobenzenesulfonic acid,NRB,121-03-9,Cc1ccc(cc1[S](O)(=O)=O)[N+]([O-])=O,unique,chemicals
+657,"1,3-di-o-tolylguanidine",NRB,97-39-2,Cc1ccccc1NC(N)=Nc2ccccc2C,unique,chemicals
+658,cosban,NRB,2655-14-3,CNC(=O)Oc1cc(C)cc(C)c1,unique,chemicals
+659,"1,2,5,6,9,10-Hexabromocyclododecane",NRB,3194-55-6,BrC1CCC(Br)C(Br)CCC(Br)C(Br)CCC1Br,unique,chemicals
+660,4-vinylcyclohexene diepoxide,NRB,106-87-6,C1CC2OC2CC1C3CO3,unique,chemicals
+661,isophorone,NRB,78-59-1,CC1=CC(=O)CC(C)(C)C1,unique,chemicals
+662,13149-00-3,NRB,13149-00-3,OC(=O)[C@@H]1CCCC[C@@H]1C(=O)OC(=O)[C@@H]2CCCC[C@@H]2C(O)=O,unique,chemicals
+663,2-ethylhexyl diphenyl phosphate,NRB,1241-94-7,CCCCC(CC)CO[P](=O)(Oc1ccccc1)Oc2ccccc2,unique,chemicals
+664,"Triphenyltin N,N-dimethyldithiocarbamate",NRB,1803-12-9,CN(C)C(=S)S[Sn](c1ccccc1)(c2ccccc2)c3ccccc3,unique,PubChem CID 273094
+665,phenthoate,NRB,2597-03-7,CCOC(=O)C(S[P](=S)(OC)OC)c1ccccc1,unique,chemicals
+666,o-ethyl o-(4-nitrophenyl) phenylphosphonothioate,NRB,2104-64-5,CCO[P](=S)(Oc1ccc(cc1)[N+]([O-])=O)c2ccccc2,unique,chemicals
+667,4-butylbenzaldehyde,NRB,1200-14-2,CCCCc1ccc(C=O)cc1,unique,chemicals
+668,pentachlorophenol,NRB,87-86-5,Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,unique,chemicals
+669,"1,3,5-Tribromo-2-(2,3-dibromo-2-methylpropoxy)benzene",NRB,36065-30-2,CC(Br)(CBr)COc1c(Br)cc(Br)cc1Br,unique,PubChem CID 118274
+670,2-(1-cyclohexenyl)cyclohexanone,NRB,1502-22-3,O=C1CCCCC1C2=CCCCC2,unique,chemicals
+671,dianol 22,NRB,901-44-0,CC(C)(c1ccc(OCCO)cc1)c2ccc(OCCO)cc2,unique,chemicals
+672,"2,3,4-Tris(1-phenylethyl)phenol",NRB,25640-71-5,CC(c1ccccc1)c2ccc(O)c(C(C)c3ccccc3)c2C(C)c4ccccc4,unique,PubChem CID 3015242
+673,21850-44-2,NRB,21850-44-2,CC(C)(c1cc(Br)c(OCC(Br)CBr)c(Br)c1)c2cc(Br)c(OCC(Br)CBr)c(Br)c2,unique,chemicals
+674,methyl 2-benzoylbenzoate,NRB,606-28-0,COC(=O)c1ccccc1C(=O)c2ccccc2,unique,chemicals
+675,cycloheximide,NRB,66-81-9,CC1CC(C)C(=O)C(C1)C(O)CC2CC(=O)NC(=O)C2,unique,chemicals
+676,dechlorane plus,NRB,13560-89-9,ClC1=C(Cl)C2(Cl)C3CCC4C(CCC3C1(Cl)C2(Cl)Cl)C5(Cl)C(=C(Cl)C4(Cl)C5(Cl)Cl)Cl,unique,chemicals
+677,"2-(2-Ethylhexyl)-3a,4,7,7a-tetrahydro-4-methyl-7-(1-methylethyl)-4,7-ethano-1H-isoindole-1,3(2H)-dione",NRB,13358-11-7,CCCCC(CC)CN1C(=O)C2C(C1=O)C3(CCC2(C)C=C3)C(C)C,unique,PubChem CID 25911
+678,n-ethyl-1-naphthylamine,NRB,118-44-5,CCNc1cccc2ccccc12,unique,chemicals
+679,,NRB,26916-60-9,CC(C)C1CCCc2ccccc12,unique,
+680,camphene,NRB,79-92-5,CC1(C)C2CCC(C2)C1=C,unique,chemicals
+681,1-chloroanthraquinone,NRB,82-44-0,Clc1cccc2C(=O)c3ccccc3C(=O)c12,unique,chemicals
+682,sumkaron red 3b,NRB,116-82-5,Nc1c(Br)cc(O)c2C(=O)c3ccccc3C(=O)c12,unique,chemicals
+683,1-hydroxyanthraquinone,NRB,129-43-1,Oc1cccc2C(=O)c3ccccc3C(=O)c12,unique,chemicals
+684,"1,2-benzanthraquinone",NRB,2498-66-0,O=C1c2ccccc2C(=O)c3c4ccccc4ccc13,unique,chemicals
+685,perbromobiphenyl,NRB,13654-09-6,Brc1c(Br)c(Br)c(c(Br)c1Br)c2c(Br)c(Br)c(Br)c(Br)c2Br,unique,chemicals
+686,"3,3'-dichlorobenzidine",NRB,91-94-1,Nc1ccc(cc1Cl)c2ccc(N)c(Cl)c2,unique,chemicals
+687,41122-70-7,NRB,41122-70-7,CCCCCCc1ccc(cc1)c2ccc(cc2)C#N,unique,chemicals
+688,"2,5-dimethyldiphenylmethane",NRB,13540-50-6,Cc1ccc(C)c(Cc2ccccc2)c1,unique,chemicals
+689,octex em,NRB,3891-29-0,CCCCCCCCCCCCCCCCCCNC(=O)N1CC1,unique,chemicals
+690,3-methylthiophene,NRB,616-44-4,Cc1cscc1,unique,chemicals
+691,2-mercaptobenzothiazole,NRB,149-30-4,S=C1Nc2ccccc2S1,unique,chemicals
+692,thiofide,NRB,120-78-5,S(Sc1sc2ccccc2n1)c3sc4ccccc4n3,unique,chemicals
+693,drometrizole,NRB,2440-22-4,Cc1ccc(O)c(c1)n2n3n2c4ccccc34,unique,chemicals
+694,2-methylpyridine,NRB,109-06-8,Cc1ccccn1,unique,chemicals
+695,3-methylpyridine,NRB,108-99-6,Cc1cccnc1,unique,chemicals
+696,2-chloropyridine,NRB,109-09-1,Clc1ccccn1,unique,chemicals
+697,3-cyanopyridine,NRB,100-54-9,N#Cc1cccnc1,unique,chemicals
+698,1-methylpiperidine,NRB,626-67-5,CN1CCCCC1,unique,chemicals
+699,quinoline,NRB,91-22-5,c1ccc2ncccc2c1,unique,chemicals
+700,ethoxyquin,NRB,91-53-2,CCOc1ccc2NC(C)(C)C=C(C)c2c1,unique,chemicals
+701,"4,4'-dithiodimorpholine",NRB,103-34-4,C1CN(CCO1)SSN2CCOCC2,unique,chemicals
+702,piperazine,NRB,110-85-0,C1CNCCN1,unique,chemicals
+703,benzoguanamine,NRB,91-76-9,Nc1nc(N)nc(n1)c2ccccc2,unique,chemicals
+704,triallyl isocyanurate,NRB,1025-15-6,C=CCN1C(=O)N(CC=C)C(=O)N(CC=C)C1=O,unique,chemicals
+705,pigment yellow 14,NRB,5468-75-7,CC(=O)C(N=Nc1ccc(cc1Cl)c2ccc(N=NC(C(C)=O)C(=O)Nc3ccccc3C)c(Cl)c2)C(=O)Nc4ccccc4C,unique,chemicals
+706,bismaleimide,NRB,13676-54-5,O=C1C=CC(=O)N1c2ccc(Cc3ccc(cc3)N4C(=O)C=CC4=O)cc2,unique,chemicals
+707,oxadiazon,NRB,19666-30-9,CC(C)Oc1cc(N2N=C(OC2=O)C(C)(C)C)c(Cl)cc1Cl,unique,chemicals
+708,chlorpyrifos,NRB,2921-88-2,CCO[P](=S)(OCC)Oc1nc(Cl)c(Cl)cc1Cl,unique,chemicals
+709,"2,6-dimethylpiperidine",NRB,504-03-0,CC1CCCC(C)N1,unique,chemicals
+710,simazine,NRB,122-34-9,CCNc1nc(Cl)nc(NCC)n1,unique,chemicals
+711,atrazine,NRB,1912-24-9,CCNc1nc(Cl)nc(NC(C)C)n1,unique,chemicals
+712,allethrin,NRB,584-79-2,CC(C)=CC1C(C(=O)OC2CC(=O)C(=C2C)CC=C)C1(C)C,unique,chemicals
+713,crotamiton,NRB,483-63-6,CCN(C(=O)\C=C\C)c1ccccc1C,unique,chemicals
+714,tetramethrin,NRB,7696-12-0,CC(C)=CC1C(C(=O)OCN2C(=O)C3=C(CCCC3)C2=O)C1(C)C,unique,chemicals
+715,o-tolidine,NRB,119-93-7,Cc1cc(ccc1N)c2ccc(N)c(C)c2,unique,chemicals
+716,triclocarban,NRB,101-20-2,Clc1ccc(NC(=O)Nc2ccc(Cl)c(Cl)c2)cc1,unique,chemicals
+717,1-phenylurea,NRB,64-10-8,NC(=O)Nc1ccccc1,unique,chemicals
+718,dibenzofuran,NRB,132-64-9,o1c2ccccc2c3ccccc13,unique,chemicals
+719,"1-Propene, tetramer",NRB,6842-15-5,C\C=C\C\C=C\C\C=C\CC=C,unique,PubChem CID 22833307
+720,dichloromethane,NRB,75-09-2,ClCCl,unique,chemicals
+721,bromochloromethane,NRB,74-97-5,ClCBr,unique,chemicals
+722,"1,3-dibromopropane",NRB,109-64-8,BrCCCBr,unique,chemicals
+723,"1,4-dichlorobutane",NRB,110-56-5,ClCCCCCl,unique,chemicals
+724,1-bromopentane,NRB,110-53-2,CCCCCBr,unique,chemicals
+725,"1,10-dibromodecane",NRB,4101-68-2,BrCCCCCCCCCCBr,unique,chemicals
+726,pentaerythritol tetrabromide,NRB,3229-00-3,BrCC(CBr)(CBr)CBr,unique,chemicals
+727,"tetrachloro-1,2-difluoroethane",NRB,76-12-0,FC(Cl)(Cl)C(F)(Cl)Cl,unique,chemicals
+728,tetrachloroethylene,NRB,127-18-4,ClC(Cl)=C(Cl)Cl,unique,chemicals
+729,"hexachloro-1,3-butadiene",NRB,87-68-3,ClC(Cl)=C(Cl)C(Cl)=C(Cl)Cl,unique,chemicals
+730,"3,5,5-trimethyl-1-hexanol",NRB,3452-97-9,CC(CCO)CC(C)(C)C,unique,chemicals
+731,"2-butyl-2-ethyl-1,3-propanediol",NRB,115-84-4,CCCCC(CC)(CO)CO,unique,chemicals
+732,trimethylolethane,NRB,77-85-0,CC(CO)(CO)CO,unique,chemicals
+733,pentaerythritol,NRB,115-77-5,OCC(CO)(CO)CO,unique,chemicals
+734,"1h,1h,7h-dodecafluoro-1-heptanol",NRB,335-99-9,OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)F,unique,chemicals
+735,n-methyldiethanolamine,NRB,105-59-9,CN(CCO)CCO,unique,chemicals
+736,isopentyl ether,NRB,544-01-4,CCCCCCCC(=O)OC,unique,chemicals
+737,2-ethylhexyl vinyl ether,NRB,103-44-6,CCCCC(CC)COC=C,unique,chemicals
+738,"1,4-butanediol diglycidyl ether",NRB,2425-79-8,C(CCOCC1CO1)COCC2CO2,unique,chemicals
+739,"1,2-bis(2-chloroethoxy)ethane",NRB,112-26-5,ClCCOCCOCCCl,unique,chemicals
+740,decyl disulfide,NRB,10496-18-1,CCCCCCCCCCSSCCCCCCCCCC,unique,chemicals
+741,4-methoxy-4-methyl-2-pentanone,NRB,107-70-0,COC(C)(C)CC(C)=O,unique,chemicals
+742,"n,n-dimethylformamide",NRB,68-12-2,CN(C)C=O,unique,chemicals
+743,trimethylolpropane trimethacrylate,NRB,3290-92-4,CCC(COC(=O)C(C)=C)(COC(=O)C(C)=C)COC(=O)C(C)=C,unique,chemicals
+744,hexadecanamide,NRB,629-54-9,CCCCCCCCCCCCCCCC(N)=O,unique,chemicals
+745,"3-octadec-17-enyloxolane-2,5-dione",NRB,28777-98-2,CCCCCCCCCCCCCCCC/C=C/C1CC(=O)OC1=O,unique,NCI Chemical Identifier Resolver
+746,trimethylolpropane triacrylate,NRB,15625-89-5,CCC(COC(=O)C=C)(COC(=O)C=C)COC(=O)C=C,unique,chemicals
+747,pentaerythritol triacrylate,NRB,3524-68-3,OCC(COC(=O)C=C)(COC(=O)C=C)COC(=O)C=C,unique,chemicals
+748,tert-butyl methacrylate,NRB,585-07-9,CC(=C)C(=O)OC(C)(C)C,unique,chemicals
+749,isopropyl chloroformate,NRB,108-23-6,CC(C)OC(Cl)=O,unique,chemicals
+750,trichloroacetic acid,NRB,76-03-9,OC(=O)C(Cl)(Cl)Cl,unique,chemicals
+751,hydroxypivalyl hydroxypivalate,NRB,1115-20-4,CC(C)(CO)COC(=O)C(C)(C)CO,unique,chemicals
+752,Neopentanetetrayl 3-(dodecylthio)propionate,NRB,29598-76-3,CCCCCCCCCCCCSCCC(=O)OCC(COC(=O)CCSCCCCCCCCCCCC)(COC(=O)CCSCCCCCCCCCCCC)COC(=O)CCSCCCCCCCCCCCC,unique,PubChem CID 122423
+753,methyl pivaloylacetate,NRB,55107-14-7,COC(=O)CC(=O)C(C)(C)C,unique,chemicals
+754,dimethyl sulfoxide,NRB,67-68-5,C[S](C)=O,unique,chemicals
+755,2372-21-6,NRB,2372-21-6,CC(C)OC(=O)OOC(C)(C)C,unique,chemicals
+756,acetone thiosemicarbazone,NRB,1752-30-3,CC(C)=NNC(N)=S,unique,chemicals
+757,nitroguanidine,NRB,556-88-7,NC(=N)N[N+]([O-])=O,unique,chemicals
+758,39680-90-5,NRB,39680-90-5,CNC(S)=S,unique,chemicals
+759,tris(2-chloroethyl) phosphate,NRB,115-96-8,ClCCO[P](=O)(OCCCl)OCCCl,unique,chemicals
+760,malathion,NRB,121-75-5,CCOC(=O)CC(S[P](=S)(OC)OC)C(=O)OCC,unique,chemicals
+761,bis(2-ethylhexyl) hydrogen phosphate,NRB,298-07-7,CCCCC(CC)CO[P](O)(=O)OCC(CC)CCCC,unique,chemicals
+762,chlorobutanol,NRB,57-15-8,CC(C)(O)C(Cl)(Cl)Cl,unique,chemicals
+763,N-[bis[(butan-2-ylideneamino)oxy]-methylsilyl]oxybutan-2-imine,NRB,22984-54-9,CCC(C)=NO[Si](C)(ON=C(C)CC)ON=C(C)CC,unique,NCI Chemical Identifier Resolver
+764,3-aminopropyltriethoxysilane,NRB,919-30-2,CCO[Si](CCCN)(OCC)OCC,unique,chemicals
+765,dibromoneopentyl glycol,NRB,3296-90-0,OCC(CO)(CBr)CBr,unique,chemicals
+766,"ethanol, 2,2'-(ethylimino)bis-",NRB,139-87-7,CCN(CCO)CCO,unique,chemicals
+767,2-(Tert-butoxy)ethan-1-ol,NRB,7580-85-0,CC(C)(C)OCCO,unique,PubChem CID 24232
+768,"2,2,4-trimethyl-1,3-pentanediol",NRB,144-19-4,CC(C)C(O)C(C)(C)CO,unique,chemicals
+769,tert-butyl peroxyacetate,NRB,107-71-1,CC(=O)OOC(C)(C)C,unique,chemicals
+770,tributyltin laurate,NRB,3090-36-6,CCCCCCCCCCCC(=O)O[Sn](CCCC)(CCCC)CCCC,unique,chemicals
+771,"Guanidine, N,N,N',N'-tetramethyl-N''-(3-(trimethoxysilyl)propyl)-",NRB,69709-01-9,CO[Si](CCCN=C(N(C)C)N(C)C)(OC)OC,unique,PubChem CID 5743595
+772,tert-amylbenzene,NRB,2049-95-8,CCC(C)(C)c1ccccc1,unique,chemicals
+773,2-chlorobenzoic acid,NRB,118-91-2,OC(=O)c1ccccc1Cl,unique,chemicals
+774,N-(1-Methylheptyl)-N'-phenyl-p-phenylenediamine,NRB,15233-47-3,CCCCCCC(C)Nc1ccc(Nc2ccccc2)cc1,unique,PubChem CID 85821
+775,o-toluidine,NRB,95-53-4,Cc1ccccc1N,unique,chemicals
+776,p-toluidine,NRB,106-49-0,Cc1ccc(N)cc1,unique,chemicals
+777,2'-methylacetoacetanilide,NRB,93-68-5,CC(=O)CC(=O)Nc1ccccc1C,unique,chemicals
+778,propanil,NRB,709-98-8,CCC(=O)Nc1ccc(Cl)c(Cl)c1,unique,chemicals
+779,"n-(2,4-dimethylphenyl)-3-oxobutanamide",NRB,97-36-9,CC(=O)CC(=O)Nc1ccc(C)cc1C,unique,chemicals
+780,n-benzylethylenediamine,NRB,4152-09-4,NCCNCc1ccccc1,unique,chemicals
+781,"2,4-dinitroaniline",NRB,97-02-9,Nc1ccc(cc1[N+]([O-])=O)[N+]([O-])=O,unique,chemicals
+782,trifluralin,NRB,1582-09-8,CCCN(CCC)c1c(cc(cc1[N+]([O-])=O)C(F)(F)F)[N+]([O-])=O,unique,chemicals
+783,nitrobenzene,NRB,98-95-3,[O-][N+](=O)c1ccccc1,unique,chemicals
+784,"2,3-dichloronitrobenzene",NRB,3209-22-1,[O-][N+](=O)c1cccc(Cl)c1Cl,unique,chemicals
+785,"2,5-dichloronitrobenzene",NRB,89-61-2,[O-][N+](=O)c1cc(Cl)ccc1Cl,unique,chemicals
+786,diphenyl oxide,NRB,101-84-8,O(c1ccccc1)c2ccccc2,unique,chemicals
+787,4-aminophenol,NRB,123-30-8,Nc1ccc(O)cc1,unique,chemicals
+788,phenacetin,NRB,62-44-2,CCOc1ccc(NC(C)=O)cc1,unique,chemicals
+789,4-nitrophenol,NRB,100-02-7,Oc1ccc(cc1)[N+]([O-])=O,unique,chemicals
+790,picric acid,NRB,88-89-1,Oc1c(cc(cc1[N+]([O-])=O)[N+]([O-])=O)[N+]([O-])=O,unique,chemicals
+791,"2,5-dichlorophenol",NRB,583-78-8,Oc1cc(Cl)ccc1Cl,unique,chemicals
+792,4433-79-8,NRB,4433-79-8,COc1cc(NC(=O)CC(C)=O)c(OC)cc1Cl,unique,chemicals
+793,"2,3,4,6-tetrachlorophenol",NRB,58-90-2,Oc1c(Cl)cc(Cl)c(Cl)c1Cl,unique,chemicals
+794,mystox,NRB,3772-94-9,CCCCCCCCCCCC(=O)Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,unique,chemicals
+795,2-chlorobenzaldehyde,NRB,89-98-5,Clc1ccccc1C=O,unique,chemicals
+796,benzalacetone,NRB,122-57-6,CC(=O)\C=C\c1ccccc1,unique,chemicals
+797,ditridecyl phthalate,NRB,119-06-2,CCCCCCCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCCCCCCC,unique,chemicals
+798,4-tert-butylbenzoic acid,NRB,98-73-7,CC(C)(C)c1ccc(cc1)C(O)=O,unique,chemicals
+799,tert-butyl peroxybenzoate,NRB,614-45-9,CC(C)(C)OOC(=O)c1ccccc1,unique,chemicals
+800,3-nitrobenzoic acid,NRB,121-92-6,OC(=O)c1cccc(c1)[N+]([O-])=O,unique,chemicals
+801,antioxidant 1076,NRB,2082-79-3,CCCCCCCCCCCCCCCCCCOC(=O)CCc1cc(c(O)c(c1)C(C)(C)C)C(C)(C)C,unique,chemicals
+802,phthalonitrile,NRB,91-15-6,N#Cc1ccccc1C#N,unique,chemicals
+803,43051-46-3,NRB,43051-46-3,OCCN(CCO)c1cccc(NC(=O)c2ccccc2)c1,unique,chemicals
+804,cyclododecane,NRB,294-62-2,C1CCCCCCCCCCC1,unique,chemicals
+805,dichlorophenylphosphine,NRB,644-97-3,ClP(Cl)c1ccccc1,unique,chemicals
+806,diphenyl tridecyl phosphite,NRB,60628-17-3,CCCCCCCCCCCCCOP(Oc1ccccc1)Oc2ccccc2,unique,chemicals
+807,cyanophos,NRB,2636-26-2,CO[P](=S)(OC)Oc1ccc(cc1)C#N,unique,chemicals
+808,n-(3-amino-4-methoxyphenyl)acetamide,NRB,6375-47-9,COc1ccc(NC(C)=O)cc1N,unique,chemicals
+809,Hexabromodiphenyl oxide,NRB,36483-60-0,Brc1cc(Br)c(Br)c(Oc2ccc(Br)c(Br)c2Br)c1,unique,PubChem CID 11028658
+810,4-(methylamino)benzoic acid,NRB,10541-83-0,CNc1ccc(cc1)C(O)=O,unique,chemicals
+811,propoxur,NRB,114-26-1,CNC(=O)Oc1ccccc1OC(C)C,unique,chemicals
+812,epbp,NRB,3792-59-4,CCO[P](=S)(Oc1ccc(Cl)cc1Cl)c2ccccc2,unique,chemicals
+813,1-ethyl-3-(3-ethylphenyl)benzene,NRB,28575-17-9,CCc1ccccc1c2ccccc2CC,unique,NCI Chemical Identifier Resolver
+814,"terphenyl, hydrogenated",NRB,61788-32-7,C1CC=CC(C1)c2ccc(cc2)C3CCC=CC3,unique,chemicals
+815,oxybenzone,NRB,131-57-7,COc1ccc(c(O)c1)C(=O)c2ccccc2,unique,chemicals
+816,tobias acid,NRB,81-16-3,Nc1ccc2ccccc2c1[S](O)(=O)=O,unique,chemicals
+817,isogamma acid,NRB,87-02-5,Nc1ccc2c(O)cc(cc2c1)[S](O)(=O)=O,unique,chemicals
+818,6-amino-4-hydroxy-2-naphthalenesulfonic acid,NRB,90-51-7,Nc1ccc2cc(cc(O)c2c1)[S](O)(=O)=O,unique,chemicals
+819,"2,3,4,4'-Tetrahydroxybenzophenone",NRB,31127-54-5,Oc1ccc(cc1)C(=O)c2ccc(O)c(O)c2O,unique,PubChem CID 919792
+820,sulfolane,NRB,126-33-0,O=[S]1(=O)CCCC1,unique,chemicals
+821,accelerator CZ,NRB,95-33-0,C1CCC(CC1)NSc2sc3ccccc3n2,unique,chemicals
+822,maleic hydrazide,NRB,123-33-1,O=C1NNC(=O)C=C1,unique,chemicals
+823,hexa(methoxymethyl)melamine,NRB,3089-11-0,COCN(COC)c1nc(nc(n1)N(COC)COC)N(COC)COC,unique,chemicals
+824,dazomet,NRB,533-74-4,CN1CSC(=S)N(C)C1,unique,chemicals
+825,naphthol as,NRB,92-77-3,Oc1cc2ccccc2cc1C(=O)Nc3ccccc3,unique,chemicals
+826,C.I. Pigment Yellow 83,NRB,5567-15-7,COc1cc(NC(=O)C(N=Nc2ccc(cc2Cl)c3ccc(N=NC(C(C)=O)C(=O)Nc4cc(OC)c(Cl)cc4OC)c(Cl)c3)C(C)=O)c(OC)cc1Cl,unique,PubChem CID 21733
+827,furan,NRB,110-00-9,o1cccc1,unique,chemicals
+828,Probenazole,NRB,27605-76-1,C=CCOC1=N[S](=O)(=O)c2ccccc12,unique,PubChem CID 91587
+829,salithion,NRB,3811-49-2,CO[P]1(=S)OCc2ccccc2O1,unique,chemicals
+830,riboflavin,NRB,83-88-5,Cc1cc2N=C3C(=O)NC(=O)N=C3N(C[C@H](O)[C@H](O)[C@H](O)CO)c2cc1C,unique,chemicals
+831,methocarbamol,NRB,532-03-6,COc1ccccc1OCC(O)COC(N)=O,unique,chemicals
+832,1-bromo-3-chloropropane,NRB,109-70-6,ClCCCBr,unique,chemicals
+833,bromoethane,NRB,74-96-4,CCBr,unique,chemicals
+834,N-octadecyl-D-gluconamide,NRB,18375-66-1,CCCCCCCCCCCCCCCCCCNC(=O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,unique,PubChem CID 87614
+835,5-Isopropylhydantoin,NRB,16935-34-5,CC(C)C1NC(=O)NC1=O,unique,PubChem CID 103033
+836,2-ethylnitrobenzene,NRB,612-22-6,CCc1ccccc1[N+]([O-])=O,unique,chemicals
+837,decachlorobiphenyl,NRB,2051-24-3,Clc1c(Cl)c(Cl)c(c(Cl)c1Cl)c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl,unique,chemicals
+838,heptane,RB,142-82-5,CCCCCCC,unique,chemicals
+839,oxirane,RB,75-21-8,C1CO1,unique,chemicals
+840,toluene,RB,108-88-3,Cc1ccccc1,unique,chemicals
+841,dibutylamine,RB,111-92-2,CCCCNCCCC,unique,chemicals
+842,linalool,RB,78-70-6,CC(C)=CCCC(C)(O)C=C,unique,chemicals
+843,2-(2-butoxyethoxy)ethanol,RB,112-34-5,CCCCOCCOCCO,unique,chemicals
+844,butyraldehyde,RB,123-72-8,CCCC=O,unique,chemicals
+845,diacetone alcohol,RB,123-42-2,CC(=O)CC(C)(C)O,unique,chemicals
+846,dimethyl glutarate,RB,1119-40-0,COC(=O)CCCC(=O)OC,unique,chemicals
+847,bis(2-ethylhexyl) but-2-enedioate,RB,141-02-6,CCCCC(CC)COC(=O)\C=C\C(=O)OCC(CC)CCCC,unique,chemicals
+848,12-hydroxyoctadecanoic acid,RB,106-14-9,CCCCCCC(O)CCCCCCCCCCC(O)=O,unique,chemicals
+849,nonadecanenitrile,RB,28623-46-3,CCCCCCCCCCCCCCCCCCC#N,unique,chemicals
+850,benzal chloride,RB,98-87-3,ClC(Cl)c1ccccc1,unique,chemicals
+851,guaiacol,RB,90-05-1,COc1ccccc1O,unique,chemicals
+852,benzyl alcohol,RB,100-51-6,OCc1ccccc1,unique,chemicals
+853,"3,4-dimethoxybenzaldehyde",RB,120-14-9,COc1ccc(C=O)cc1OC,unique,chemicals
+854,4-methylbenzoic acid,RB,99-94-5,Cc1ccc(cc1)C(O)=O,unique,chemicals
+855,m-toluic acid,RB,99-04-7,Cc1cccc(c1)C(O)=O,unique,chemicals
+856,bis(2-hydroxyethyl) terephthalate,RB,959-26-2,OCCOC(=O)c1ccc(cc1)C(=O)OCCO,unique,chemicals
+857,4-hydroxybenzonitrile,RB,767-00-0,Oc1ccc(cc1)C#N,unique,chemicals
+858,p-toluenesulfonic acid,RB,104-15-4,Cc1ccc(cc1)[S](O)(=O)=O,unique,chemicals
+859,4-methoxybenzaldehyde,RB,123-11-5,COc1ccc(C=O)cc1,unique,chemicals
+860,hedione,RB,24851-98-7,CCCCCC1C(CCC1=O)CC(=O)OC,unique,chemicals
+861,imidazole,RB,288-32-4,[nH]1ccnc1,unique,chemicals
+862,3-hydroxypyridine,RB,109-00-2,Oc1cccnc1,unique,chemicals
+863,1-hexene,RB,592-41-6,CCCCC=C,unique,chemicals
+864,2-bromopropane,RB,75-26-3,CC(C)Br,unique,chemicals
+865,butylamine,RB,109-73-9,CCCCN,unique,chemicals
+866,1-hexadecanol,RB,36653-82-4,CCCCCCCCCCCCCCCCO,unique,chemicals
+867,2-methoxyethanol,RB,109-86-4,COCCO,unique,chemicals
+868,propyl acetate,RB,109-60-4,CCCOC(C)=O,unique,chemicals
+869,erucylamide,RB,112-84-5,CCCCCCCC\C=C/CCCCCCCCCCCC(N)=O,unique,chemicals
+870,adipic acid,RB,124-04-9,OC(=O)CCCCC(O)=O,unique,chemicals
+871,2-methoxyethyl acrylate,RB,3121-61-7,COCCOC(=O)C=C,unique,chemicals
+872,2-Hydroxypropyl methacrylate,RB,923-26-2,CC(O)COC(=O)C(C)=C,unique,chemicals
+873,sorbic acid,RB,110-44-1,C/C=C/C=C/C(O)=O,unique,chemicals
+874,itaconic acid,RB,97-65-4,OC(=O)CC(=C)C(O)=O,unique,chemicals
+875,butyl acetoacetate,RB,591-60-6,CCCCOC(=O)CC(C)=O,unique,chemicals
+876,aniline,RB,62-53-3,Nc1ccccc1,unique,chemicals
+877,benzyl methacrylate,RB,2495-37-6,CC(=C)C(=O)OCc1ccccc1,unique,chemicals
+878,2-phenylethanol,RB,60-12-8,OCCc1ccccc1,unique,chemicals
+879,styrene oxide,RB,96-09-3,C1OC1c2ccccc2,unique,chemicals
+880,hippuric acid,RB,495-69-2,OC(=O)CNC(=O)c1ccccc1,unique,chemicals
+881,n-methylanthranilic acid,RB,119-68-6,CNc1ccccc1C(O)=O,unique,chemicals
+882,alpha-terpineol,RB,98-55-5,CC1=CCC(CC1)C(C)(C)O,unique,chemicals
+883,propiophenone,RB,93-55-0,CCC(=O)c1ccccc1,unique,chemicals
+884,"3-Acetyl-6-methyl-2H-pyran-2,4(3H)-dione",RB,520-45-6,CC(=O)C1C(=O)OC(=CC1=O)C,unique,chemicals
+885,xylitol,RB,87-99-0,OC[C@@H](O)[C@H](O)[C@@H](O)CO,unique,chemicals
+886,benzoin,RB,119-53-9,OC(c1ccccc1)C(=O)c2ccccc2,unique,chemicals
+887,beta-alanine,RB,107-95-9,NCCC(O)=O,unique,chemicals
+888,1-chlorooctane,RB,111-85-3,CCCCCCCCCl,unique,chemicals
+889,2-ethoxyethanol,RB,110-80-5,CCOCCO,unique,chemicals
+890,oleic acid,RB,112-80-1,CCCCCCCC\C=C/CCCCCCCC(O)=O,unique,chemicals
+891,methyl laurate,RB,111-82-0,CCCCCCCCCCCC(=O)OC,unique,chemicals
+892,succinic acid,RB,110-15-6,OC(=O)CCC(O)=O,unique,chemicals
+893,2-hydroxyethyl acrylate,RB,818-61-1,OCCOC(=O)C=C,unique,chemicals
+894,citric acid,RB,77-92-9,OC(=O)CC(O)(CC(O)=O)C(O)=O,unique,chemicals
+895,tartaric acid,RB,133-37-9,OC(C(O)C(O)=O)C(O)=O,unique,chemicals
+896,2-butanol,RB,78-92-2,CCC(C)O,unique,chemicals
+897,terephthalic acid,RB,100-21-0,OC(=O)c1ccc(cc1)C(O)=O,unique,chemicals
+898,phenylacetonitrile,RB,140-29-4,N#CCc1ccccc1,unique,chemicals
+899,dipentene,RB,138-86-3,CC(=C)C1CCC(=CC1)C,unique,chemicals
+900,cyclohexyl methacrylate,RB,101-43-9,CC(=C)C(=O)OC1CCCCC1,unique,chemicals
+901,n-methylethanolamine,RB,109-83-1,CNCCO,unique,chemicals
+902,diisopropanolamine,RB,110-97-4,CC(O)CNCC(C)O,unique,chemicals
+903,triethylene glycol monomethyl ether,RB,112-35-6,COCCOCCOCCO,unique,chemicals
+904,chloroacetic acid,RB,79-11-8,OC(=O)CCl,unique,chemicals
+905,dioctyl phthalate,RB,117-84-0,CCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCC,unique,chemicals
+906,dicyclohexyl phthalate,RB,84-61-7,O=C(OC1CCCCC1)c2ccccc2C(=O)OC3CCCCC3,unique,chemicals
+907,2-naphthol,RB,135-19-3,Oc1ccc2ccccc2c1,unique,chemicals
+908,pyridine,RB,110-86-1,c1ccncc1,unique,chemicals
+909,Sorbitan monododecanoate,RB,1338-39-2,CCCCCCCCCCCC(=O)OCC(O)C1OCC(O)C1O,unique,PubChem CID 11046239
+910,"1,1,2,2,3,3,4,4,5,6-decafluoro-5,6-bis(trifluoromethyl)cyclohexane",NRB,306-98-9,FC(F)(F)C1(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C1(F)C(F)(F)F,unique,chemicals
+911,,NRB,,,ambiguous,
+912,chlorophenothane,NRB,50-29-3,Clc1ccc(cc1)C(c2ccc(Cl)cc2)C(Cl)(Cl)Cl,unique,chemicals
+913,2-(2'-Hydroxy-3'5-di-tert-butylphenyl) benzotriazole,NRB,3846-71-7,CC(C)(C)c1cc(n2nc3ccccc3n2)c(O)c(c1)C(C)(C)C,unique,PubChem CID 77455
+914,"2,4-Di-tert-butyl-6-(5-chloro-2H-benzotriazol-2-yl)phenol",NRB,3864-99-1,CC(C)(C)c1cc(n2nc3ccc(Cl)cc3n2)c(O)c(c1)C(C)(C)C,unique,PubChem CID 77470
+915,heptachlor,NRB,76-44-8,ClC1C=CC2C1C3(Cl)C(=C(Cl)C2(Cl)C3(Cl)Cl)Cl,unique,chemicals
+916,Hexachlorocyclohexane,NRB,608-73-1,ClC1C(Cl)C(Cl)C(Cl)C(Cl)C1Cl,unique,PubChem CID 727
+917,chloropicrin,NRB,76-06-2,[O-][N+](=O)C(Cl)(Cl)Cl,unique,chemicals
+918,bis(2-dimethylaminoethyl) ether,NRB,3033-62-3,CN(C)CCOCCN(C)C,unique,chemicals
+919,"1,3-dimethylurea",NRB,96-31-1,CNC(=O)NC,unique,chemicals
+920,"2,2-dibromo-2-cyanoacetamide",NRB,10222-01-2,NC(=O)C(Br)(Br)C#N,unique,chemicals
+921,2-chloro-4-nitroaniline,NRB,121-87-9,Nc1ccc(cc1Cl)[N+]([O-])=O,unique,chemicals
+922,2-methoxy-4-nitroaniline,NRB,97-52-9,COc1cc(ccc1N)[N+]([O-])=O,unique,chemicals
+923,"2-chloro-1,4-dimethoxybenzene",NRB,2100-42-7,COc1ccc(OC)c(Cl)c1,unique,chemicals
+924,3-methyl-4-(methylthio)phenol,NRB,3120-74-9,CSc1ccc(O)cc1C,unique,chemicals
+925,2-amino-5-nitrobenzonitrile,NRB,17420-30-3,Nc1ccc(cc1C#N)[N+]([O-])=O,unique,chemicals
+926,"1,2-difluorobenzene",NRB,367-11-3,Fc1ccccc1F,unique,chemicals
+927,"Tetraglycidyl 4,4'-diaminodiphenylmethane",NRB,28768-32-3,C1OC1CN(CC2CO2)c3ccc(Cc4ccc(cc4)N(CC5CO5)CC6CO6)cc3,unique,PubChem CID 91593
+928,triglycidyl isocyanurate,NRB,2451-62-9,O=C1N(CC2CO2)C(=O)N(CC3CO3)C(=O)N1CC4CO4,unique,chemicals
+929,methoxsalen,NRB,298-81-7,COc1c2occc2cc3C=CC(=O)Oc13,unique,chemicals
+930,5333-84-6,NRB,5333-84-6,CC1=CCC2C(C1)C(=O)OC2=O,unique,chemicals
+931,307-70-0,NRB,307-70-0,OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)F,unique,chemicals
+932,"phosphonic acid,(2-ethylhexyl)-, mono(2-ethylhexyl) ester",NRB,14802-03-0,CCCCC(CC)CO[P](O)(=O)CC(CC)CCCC,unique,chemicals
+933,dibutyltin oxide,NRB,818-08-6,CCCC[Sn](=O)CCCC,unique,chemicals
+934,mesitylene,NRB,108-67-8,Cc1cc(C)cc(C)c1,unique,chemicals
+935,(2-chloroethyl)benzene,NRB,622-24-2,ClCCc1ccccc1,unique,chemicals
+936,2-chlorotoluene,NRB,95-49-8,Cc1ccccc1Cl,unique,chemicals
+937,4-chlorotoluene,NRB,106-43-4,Cc1ccc(Cl)cc1,unique,chemicals
+938,4-chloro-alpha-methylstyrene,NRB,1712-70-5,CC(=C)c1ccc(Cl)cc1,unique,chemicals
+939,"n,n-diethylaniline",NRB,91-66-7,CCN(CC)c1ccccc1,unique,chemicals
+940,"3,4-dichloroaniline",NRB,95-76-1,Nc1ccc(Cl)c(Cl)c1,unique,chemicals
+941,"2,4,6-trichloroaniline",NRB,634-93-5,Nc1c(Cl)cc(Cl)cc1Cl,unique,chemicals
+942,n-nitrosodiphenylamine,NRB,86-30-6,O=NN(c1ccccc1)c2ccccc2,unique,chemicals
+943,"phenol, dinonyl-",NRB,1323-65-5,CCCCCCCCCc1cccc(O)c1CCCCCCCCC,unique,chemicals
+944,"2,4-dinitrophenol",NRB,51-28-5,Oc1ccc(cc1[N+]([O-])=O)[N+]([O-])=O,unique,chemicals
+945,4-chloro-2-methylphenol,NRB,1570-64-5,Cc1cc(Cl)ccc1O,unique,chemicals
+946,"2,4,5-trichlorophenol",NRB,95-95-4,Oc1cc(Cl)c(Cl)cc1Cl,unique,chemicals
+947,"4-bromo-2,5-dichlorophenol",NRB,1940-42-7,Oc1cc(Cl)c(Br)cc1Cl,unique,chemicals
+948,((Dibromomethylphenoxy)methyl)oxirane,NRB,30171-80-3,BrC(Br)c1ccccc1OCC2CO2,unique,PubChem CID 3035339
+949,"2,5-Cyclohexadiene-1,4-dione, 1,4-bis(O-benzoyloxime)",NRB,120-52-5,O=C(O\N=C1\C=C\C(C=C1)=N/OC(=O)c2ccccc2)c3ccccc3,unique,PubChem CID 67122
+950,dicumyl peroxide,NRB,80-43-3,CC(C)(OOC(C)(C)c1ccccc1)c2ccccc2,unique,chemicals
+951,vinylcyclohexene,NRB,100-40-3,C=CC1CCC=CC1,unique,chemicals
+952,menthol,NRB,1490-04-6,CC(C)C1CCC(C)CC1O,unique,chemicals
+953,Trixylenyl phosphate,NRB,25155-23-1,Cc1cc(C)cc(O[P](=O)(Oc2cc(C)cc(C)c2)Oc3cc(C)cc(C)c3)c1,unique,PubChem CID 19736
+954,"1-phenyl-1-(2,5-xylyl)ethane",NRB,6165-51-1,CC(c1ccccc1)c2cc(C)ccc2C,unique,chemicals
+955,4-cumylphenol,NRB,599-64-4,CC(C)(c1ccccc1)c2ccc(O)cc2,unique,chemicals
+956,1-chloronaphthalene,NRB,90-13-1,Clc1cccc2ccccc12,unique,chemicals
+957,1-methoxynaphthalene,NRB,2216-69-5,COc1cccc2ccccc12,unique,chemicals
+958,2-tert-butylanthraquinone,NRB,84-47-9,CC(C)(C)c1ccc2C(=O)c3ccccc3C(=O)c2c1,unique,chemicals
+959,2-chloroanthraquinone,NRB,131-09-9,Clc1ccc2C(=O)c3ccccc3C(=O)c2c1,unique,chemicals
+960,2-naphthalenethiol,NRB,91-60-1,Sc1ccc2ccccc2c1,unique,chemicals
+961,carbazole,NRB,86-74-8,[nH]1c2ccccc2c3ccccc13,unique,chemicals
+962,32669-06-0,NRB,32669-06-0,ClCCOC(c1ccccc1)c2ccccc2,unique,chemicals
+963,triclosan,NRB,3380-34-5,Oc1cc(Cl)ccc1Oc2ccc(Cl)cc2Cl,unique,chemicals
+964,bis(2-chloro-1-methylethyl) ether,NRB,108-60-1,CC(CCl)OC(C)CCl,unique,chemicals
+965,4-nitroaniline,NRB,100-01-6,Nc1ccc(cc1)[N](=O)=O,unique,chemicals
+966,"n,n-diethyl-m-toluamide",NRB,134-62-3,CCN(CC)C(=O)c1cccc(C)c1,unique,chemicals
+967,benzanthrenone,NRB,82-05-3,O=C1c2ccccc2c3cccc4cccc1c34,unique,chemicals
+968,azacyclotridecan-2-one,NRB,947-04-6,O=C1CCCCCCCCCCCN1,unique,chemicals
+969,benzothiazole,NRB,95-16-9,s1cnc2ccccc12,unique,chemicals
+970,"1,2-dichloropropane",NRB,78-87-5,CC(Cl)CCl,unique,chemicals
+971,"1,1,2,2-Tetrahydroperfluoro-1-decanol",NRB,678-39-7,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,unique,PubChem CID 69619
+972,dichlofluanid,NRB,1085-98-9,CN(C)[S](=O)(=O)N(SC(F)(Cl)Cl)c1ccccc1,unique,chemicals
+973,acenaphthylene,NRB,208-96-8,c1cc2cccc3C=Cc(c1)c23,unique,chemicals
+974,trityl chloride,NRB,76-83-5,ClC(c1ccccc1)(c2ccccc2)c3ccccc3,unique,chemicals
+975,triethanolamine,NRB,102-71-6,OCCN(CCO)CCO,unique,chemicals
+976,urethane,NRB,51-79-6,CCOC(N)=O,unique,chemicals
+977,dimethoate,NRB,60-51-5,CNC(=O)CS[P](=S)(OC)OC,unique,chemicals
+978,4-Octyl-N-(4-octylphenyl)aniline,NRB,26603-23-6,CCCCCCCCc1ccccc1Nc2ccccc2CCCCCCCC,unique,NCI Chemical Identifier Resolver
+979,bis(4-octylphenyl)amine,NRB,101-67-7,CCCCCCCCc1ccc(Nc2ccc(CCCCCCCC)cc2)cc1,unique,chemicals
+980,2-methylbenzenesulfonamide,NRB,88-19-7,Cc1ccccc1[S](N)(=O)=O,unique,chemicals
+981,Tris(isopropylphenyl) phosphate,NRB,26967-76-0,CC(C)c1ccc(O[P](=O)(Oc2ccc(cc2)C(C)C)Oc3ccc(cc3)C(C)C)cc1,unique,PubChem CID 75628
+982,benzenesulfonamide,NRB,98-10-2,N[S](=O)(=O)c1ccccc1,unique,chemicals
+983,Methyl nadic anhydride,NRB,25134-21-8,CC1=CC2CC1C3C2C(=O)OC3=O,unique,PubChem CID 32802
+984,"1-(2,5-dichloro-4-sulfophenyl)-3-methyl-5-pyrazolone",NRB,84-57-1,CC1=NN(C(=O)C1)c2cc(Cl)c(cc2Cl)[S](O)(=O)=O,unique,chemicals
+985,2-imidazolidinethione,NRB,96-45-7,S=C1NCCN1,unique,chemicals
+986,"2,5-pyridinedicarboxylic acid",NRB,100-26-5,OC(=O)c1ccc(nc1)C(O)=O,unique,chemicals
+987,morpholine,NRB,110-91-8,C1COCCN1,unique,chemicals
+988,tris(hydroxyethyl) isocyanurate,NRB,839-90-7,OCCN1C(=O)N(CCO)C(=O)N(CCO)C1=O,unique,chemicals
+989,kayalon fast yellow yl,NRB,5124-25-4,[O-][N+](=O)c1cc(ccc1Nc2ccccc2)[S](=O)(=O)Nc3ccccc3,unique,chemicals
+990,2814-20-2,NRB,2814-20-2,CC(C)C1=NC(=O)C=C(C)N1,unique,chemicals
+991,"1,3-dichloropropene",NRB,542-75-6,ClCC=CCl,unique,chemicals
+992,3-methoxypropylamine,NRB,5332-73-0,COCCCN,unique,chemicals
+993,"n,n-dimethylacrylamide",NRB,2680-03-7,CN(C)C(=O)C=C,unique,chemicals
+994,"3,3'-iminodipropionitrile",NRB,111-94-4,N#CCCNCCC#N,unique,chemicals
+995,thiram,NRB,137-26-8,CN(C)C(=S)SSC(=S)N(C)C,unique,chemicals
+996,fyrol fr 2,NRB,13674-87-8,ClCC(CCl)O[P](=O)(OC(CCl)CCl)OC(CCl)CCl,unique,chemicals
+997,2-(chloromethyl)-2-methyloxirane,NRB,598-09-4,CC1(CCl)CO1,unique,chemicals
+998,edetol,NRB,102-60-3,CC(O)CN(CCN(CC(C)O)CC(C)O)CC(C)O,unique,chemicals
+999,n-methylaniline,NRB,100-61-8,CNc1ccccc1,unique,chemicals
+1000,n-methylacetanilide,NRB,579-10-2,CN(C(C)=O)c1ccccc1,unique,chemicals
+1001,"n,n'-diphenyl-p-phenylenediamine",NRB,74-31-7,N(c1ccccc1)c2ccc(Nc3ccccc3)cc2,unique,chemicals
+1002,"n,n-dimethylbenzylamine",NRB,103-83-3,CN(C)Cc1ccccc1,unique,chemicals
+1003,musk xylene,NRB,81-15-2,Cc1c(c(C)c(c(c1[N+]([O-])=O)C(C)(C)C)[N+]([O-])=O)[N+]([O-])=O,unique,chemicals
+1004,6-tert-butyl-m-cresol,NRB,88-60-8,Cc1ccc(c(O)c1)C(C)(C)C,unique,chemicals
+1005,nitrofen,NRB,1836-75-5,[O-][N+](=O)c1ccc(Oc2ccc(Cl)cc2Cl)cc1,unique,chemicals
+1006,3-nitroanisole,NRB,555-03-3,COc1cccc(c1)[N+]([O-])=O,unique,chemicals
+1007,4-methoxy-2-nitroaniline,NRB,96-96-8,COc1ccc(N)c(c1)[N+]([O-])=O,unique,chemicals
+1008,4-chlorophenol,NRB,106-48-9,Oc1ccc(Cl)cc1,unique,chemicals
+1009,"1,4-Bis(alpha-(t-butyldioxy)isopropyl)benzene",NRB,25155-25-3,CC(C)(C)OOC(C)(C)c1ccc(cc1)C(C)(C)OOC(C)(C)C,unique,PubChem CID 17721
+1010,Pinanylhydroperoxide,NRB,5405-84-5,CC1(C)C2CCC(C)(OO)C1C2,unique,PubChem CID 221170
+1011,"3,3,5-trimethylcyclohexanone",NRB,873-94-9,CC1CC(=O)CC(C)(C)C1,unique,chemicals
+1012,M-Terphenyl,NRB,26140-60-3,c1ccc(cc1)c2ccc(cc2)c3ccccc3,unique,PubChem CID 7076
+1013,1-methylnaphthalene,NRB,90-12-0,Cc1cccc2ccccc12,unique,chemicals
+1014,bis(4-hydroxyphenyl)methane,NRB,620-92-8,Oc1ccc(Cc2ccc(O)cc2)cc1,unique,chemicals
+1015,5809-23-4,NRB,5809-23-4,CCN(CC)c1ccc(c(O)c1)C(=O)c2ccccc2C(O)=O,unique,chemicals
+1016,2-isobutoxynaphthalene,NRB,2173-57-1,CC(C)COc1ccc2ccccc2c1,unique,chemicals
+1017,"2-amino-1,5-naphthalenedisulfonic acid",NRB,117-62-4,Nc1ccc2c(cccc2[S](O)(=O)=O)c1[S](O)(=O)=O,unique,chemicals
+1018,Decalin,NRB,91-17-8,C1CCC2CCCCC2C1,unique,PubChem CID 7044
+1019,Tricyclodecanedimethanol,NRB,26896-48-0,OCC1CC23CCC1(CC2)CC3CO,unique,PubChem CID 160138
+1020,anthracene,NRB,120-12-7,c1ccc2cc3ccccc3cc2c1,unique,chemicals
+1021,2-aminoanthraquinone,NRB,117-79-3,Nc1ccc2C(=O)c3ccccc3C(=O)c2c1,unique,chemicals
+1022,"1,4-Bis((1-methylethyl)amino)-9,10-anthracenedione",NRB,14233-37-5,CC(C)Nc1ccc(NC(C)C)c2C(=O)c3ccccc3C(=O)c12,unique,PubChem CID 61719
+1023,1h-benzotriazole,NRB,95-14-7,[nH]1nc2ccccc2n1,unique,chemicals
+1024,phenytoin,NRB,57-41-0,O=C1NC(=O)C(N1)(c2ccccc2)c3ccccc3,unique,chemicals
+1025,thioacetamide,NRB,62-55-5,CC(N)=S,unique,chemicals
+1026,"1,1,2,2-tetrabromoethane",NRB,79-27-6,BrC(Br)C(Br)Br,unique,chemicals
+1027,"2,2-Dichloro-1,1,1-trifluoroethane",NRB,306-83-2,FC(F)(F)C(Cl)Cl,unique,chemicals
+1028,"3,4-dichloro-1-butene",NRB,760-23-6,ClCC(Cl)C=C,unique,chemicals
+1029,perfluorotributylamine,NRB,311-89-7,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)N(C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,unique,chemicals
+1030,bis(2-chloroethyl) ether,NRB,111-44-4,ClCCOCCCl,unique,chemicals
+1031,2-isopropoxyethanol,NRB,109-59-1,CC(C)OCCO,unique,chemicals
+1032,"3,5,5-trimethylhexanal",NRB,5435-64-3,CC(CC=O)CC(C)(C)C,unique,chemicals
+1033,chloral,NRB,75-87-6,ClC(Cl)(Cl)C=O,unique,chemicals
+1034,Docosanamide,NRB,3061-75-4,CCCCCCCCCCCCCCCCCCCCCC(N)=O,unique,PubChem CID 76468
+1035,dimethyl phosphite,NRB,868-85-9,CO[PH](=O)OC,unique,chemicals
+1036,tripentyl phosphate,NRB,2528-38-3,CCCCCO[P](=O)(OCCCCC)OCCCCC,unique,chemicals
+1037,perfluorooctanoic acid,NRB,335-67-1,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,unique,chemicals
+1038,"1,2,4-trimethylbenzene",NRB,95-63-6,Cc1ccc(C)c(C)c1,unique,chemicals
+1039,"2,3,4,5,6-pentabromotoluene",NRB,87-83-2,Cc1c(Br)c(Br)c(Br)c(Br)c1Br,unique,chemicals
+1040,p-phenylenediamine,NRB,106-50-3,Nc1ccc(N)cc1,unique,chemicals
+1041,4'-aminoacetanilide,NRB,122-80-5,CC(=O)Nc1ccc(N)cc1,unique,chemicals
+1042,2-tert-butyl-6-methylphenol,NRB,2219-82-1,Cc1cccc(c1O)C(C)(C)C,unique,chemicals
+1043,"2,4,6-trimethylphenol",NRB,527-60-6,Cc1cc(C)c(O)c(C)c1,unique,chemicals
+1044,"2,4-dimethyl-6-tert-butylphenol",NRB,1879-09-0,Cc1cc(C)c(O)c(c1)C(C)(C)C,unique,chemicals
+1045,2-chloro-5-methylphenol,NRB,615-74-7,Cc1ccc(Cl)c(O)c1,unique,chemicals
+1046,4-(methylthio)phenol,NRB,1073-72-9,CSc1ccc(O)cc1,unique,chemicals
+1047,lilial,NRB,80-54-6,CC(Cc1ccc(cc1)C(C)(C)C)C=O,unique,chemicals
+1048,"4,6-dinitro-o-cresol",NRB,534-52-1,Cc1cc(cc(c1O)[N+]([O-])=O)[N+]([O-])=O,unique,chemicals
+1049,phoxim,NRB,14816-18-3,CCO[P](=S)(OCC)O\N=C(/C#N)c1ccccc1,unique,chemicals
+1050,"dimethyl 2,6-naphthalenedicarboxylate",NRB,840-65-3,COC(=O)c1ccc2cc(ccc2c1)C(=O)OC,unique,chemicals
+1051,"2,2,6,6-tetramethyl-4-piperidone",NRB,826-36-8,CC1(C)CC(=O)CC(C)(C)N1,unique,chemicals
+1052,sbb057042,NRB,40220-08-4,C=CC(=O)OCCN1C(=O)N(CCOC(=O)C=C)C(=O)N(CCOC(=O)C=C)C1=O,unique,chemicals
+1053,"Propanenitrile, 3-((2-(benzoyloxy)ethyl)(4-(2-(4-nitrophenyl)diazenyl)phenyl)amino)-",NRB,40690-89-9,O=C(OCCN(CCC#N)c1ccc(cc1)N=Nc2ccc(cc2)[N](=O)=O)c3ccccc3,unique,PubChem CID 162422
+1054,Copper monochlorophthalocyanine,NRB,12239-87-1,Clc1cccc2C3=NC4=NC(=Nc5n6[Cu]N3C(=NC7=NC(=Nc6c8ccccc58)c9ccccc79)c12)c%10ccccc4%10,unique,PubChem CID 138394853
+1055,"1,2-dichloro-3-phenylbenzene",NRB,25512-42-9,Clc1ccccc1c2ccccc2Cl,unique,NCI Chemical Identifier Resolver
